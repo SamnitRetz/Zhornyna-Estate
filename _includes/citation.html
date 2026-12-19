@@ -1,0 +1,19 @@
+{%- comment -%}
+Бібліографічний опис. Якщо в записі є doi, DOI в описі стає активним посиланням https://doi.org/…
+(якщо DOI в тексті опису немає — додається в кінці). nolink=true — без посилання (опис уже всередині іншого посилання).
+{%- endcomment -%}
+{%- assign cit = include.w.citation -%}
+{%- if include.w.doi -%}
+  {%- assign doi_url = "https://doi.org/" | append: include.w.doi -%}
+  {%- if include.nolink -%}
+    {%- assign doi_html = doi_url -%}
+  {%- else -%}
+    {%- capture doi_html %}<a href="{{ doi_url }}" target="_blank" rel="noopener">{{ doi_url }}</a>{% endcapture -%}
+  {%- endif -%}
+  {%- if cit contains include.w.doi -%}
+    {%- assign cit = cit | replace: include.w.doi, doi_html -%}
+  {%- else -%}
+    {%- assign cit = cit | append: " DOI: " | append: doi_html -%}
+  {%- endif -%}
+{%- endif -%}
+{{ cit }}
