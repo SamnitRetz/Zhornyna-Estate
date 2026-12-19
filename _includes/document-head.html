@@ -1,0 +1,54 @@
+{%- assign w = site.data.works | where: "key", page.key | first %}
+{%- assign base = page.url | absolute_url %}
+    <meta name="citation_title" content="{{ w.title | escape }}">
+{%- for a in w.authors %}
+    <meta name="citation_author" content="{{ a | escape }}">
+{%- endfor %}
+    <meta name="citation_publication_date" content="{{ w.year }}">
+{%- if w.container %}
+    <meta name="citation_journal_title" content="{{ w.container | escape }}">
+{%- endif %}
+{%- if w.volume %}
+    <meta name="citation_volume" content="{{ w.volume }}">
+{%- endif %}
+{%- if w.issue %}
+    <meta name="citation_issue" content="{{ w.issue }}">
+{%- endif %}
+{%- if w.firstpage %}
+    <meta name="citation_firstpage" content="{{ w.firstpage }}">
+    <meta name="citation_lastpage" content="{{ w.lastpage }}">
+{%- endif %}
+    <meta name="citation_language" content="{{ w.lang }}">
+{%- if w.files %}
+    <meta name="citation_pdf_url" content="{{ base }}{{ w.files[0].file }}">
+{%- endif %}
+    <meta name="citation_fulltext_html_url" content="{{ base }}">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "@id": {{ base | jsonify }},
+      "identifier": {{ w.zpp | jsonify }},
+      "headline": {{ w.title | jsonify }},
+{%- if w.title_en %}
+      "alternativeHeadline": {{ w.title_en | jsonify }},
+{%- endif %}
+      "inLanguage": {{ w.lang | jsonify }},
+      "author": [{% for a in w.authors %}{"@type": "Person", "name": {{ a | replace: ",", "" | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "datePublished": "{{ w.year }}",
+      "pagination": {{ w.pages | jsonify }},
+      "isPartOf": {
+        "@type": "PublicationIssue",
+        "issueNumber": {{ w.issue | jsonify }},
+        "datePublished": "{{ w.year }}",
+        "isPartOf": {"@type": "Periodical", "name": {{ w.container | jsonify }}}
+      },
+      "about": {{ w.about | jsonify }},
+      "isAccessibleForFree": true,
+      "encoding": [{% for f in w.files %}
+        {"@type": "MediaObject", "encodingFormat": "application/pdf", "name": {{ f.name | jsonify }}, "contentUrl": {{ base | append: f.file | jsonify }}, "sha256": {{ f.sha256 | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+      ],
+      "publisher": {"@type": "Organization", "name": "Zhornyna Plantation Project", "url": "https://zhornyna.estate/"},
+      "contributor": {"@type": "Person", "name": "Максим Малигін", "roleName": "оцифрування та підготовка"}
+    }
+    </script>

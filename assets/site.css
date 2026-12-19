@@ -1,0 +1,69 @@
+/* Спільний стиль внутрішніх сторінок (статті, бібліографія, авторські права) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body, html { min-height: 100%; font-family: 'Montserrat', sans-serif; color: #222; }
+.bg-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.9)), url('/bg.jpg?v=1000');
+    background-size: cover; background-position: bottom center; z-index: -1;
+}
+@media (orientation: portrait) {
+    .bg-overlay { background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.9)), url('/bg-mobile.jpg?v=1'); }
+}
+.container { display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
+.top-nav { display: flex; gap: 25px; margin: 20px 0 36px; flex-wrap: wrap; justify-content: center; }
+.top-nav a { text-decoration: none; color: #2d5a27; font-weight: 600; font-size: 1.1rem; letter-spacing: 0.5px; transition: transform 0.3s ease; }
+.top-nav a:hover { color: #1a3616; transform: translateY(-2px); }
+.top-nav a[aria-current="page"] { border-bottom: 2px solid #2d5a27; }
+
+article { width: 100%; max-width: 760px; background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(45, 90, 39, 0.35); border-radius: 8px; padding: 36px 40px; }
+.doc-id { font-size: 0.8rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #2d5a27; margin-bottom: 14px; }
+h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 4vw, 2.2rem); line-height: 1.25; color: #2d5a27; margin-bottom: 10px; }
+.author { font-size: 1.1rem; margin-bottom: 24px; }
+h2 { font-size: 0.78rem; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #2d5a27; margin: 26px 0 8px; }
+p, li { line-height: 1.65; font-weight: 400; }
+p + p { margin-top: 10px; }
+.lead { font-weight: 300; font-size: 1.05rem; }
+.cite { background: rgba(45, 90, 39, 0.07); border-left: 3px solid #2d5a27; padding: 12px 16px; }
+ul, ol { padding-left: 1.2em; }
+a.inline, article p a, article li a { color: #2d5a27; }
+
+.downloads { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.dl { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      border: 1px solid #2d5a27; border-radius: 8px; padding: 14px 18px; background: rgba(255, 255, 255, 0.6); }
+.dl-text strong { display: block; color: #2d5a27; }
+.dl-text span { font-size: 0.85rem; color: #555; }
+.btn { text-decoration: none; background: #2d5a27; color: #fff !important; font-weight: 600; padding: 10px 18px; border-radius: 6px; white-space: nowrap; transition: background 0.2s ease; }
+.btn:hover { background: #1a3616; }
+.hash { font-family: ui-monospace, Consolas, monospace; font-size: 0.72rem; word-break: break-all; color: #444; margin-top: 4px; }
+.muted { font-size: 0.9rem; color: #555; }
+.rights { margin-top: 30px; padding-top: 16px; border-top: 1px solid rgba(45, 90, 39, 0.3); font-size: 0.85rem; color: #444; }
+
+/* Повний текст статті */
+.fulltext { margin-top: 6px; font-family: Georgia, 'Times New Roman', serif; font-size: 1.04rem; }
+.fulltext p { line-height: 1.75; text-indent: 1.5em; text-align: justify; hyphens: auto; }
+.fulltext p + p { margin-top: 4px; }
+.fulltext .udc { text-indent: 0; font-size: 0.9rem; color: #555; margin-bottom: 10px; }
+.fulltext h3 { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; letter-spacing: 1.2px; text-transform: uppercase; color: #2d5a27; margin: 22px 0 8px; }
+.fulltext ol { font-size: 0.95rem; }
+.fulltext ol li { line-height: 1.55; margin-bottom: 4px; }
+.fulltext .summary p { text-indent: 0; }
+.page-mark { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; color: #2d5a27; background: rgba(45, 90, 39, 0.1); border-radius: 3px; padding: 1px 5px; white-space: nowrap; }
+details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 600; }
+
+/* Бібліографія */
+.biblio { list-style: none; padding: 0; }
+.biblio > li { padding: 14px 0; border-bottom: 1px solid rgba(45, 90, 39, 0.18); }
+.biblio > li:target { background: rgba(45, 90, 39, 0.08); }
+.biblio .year { display: inline-block; min-width: 3.2em; font-weight: 600; color: #2d5a27; }
+.biblio .annot { font-size: 0.9rem; color: #444; margin-top: 4px; }
+.biblio .links { font-size: 0.85rem; margin-top: 6px; display: flex; gap: 14px; flex-wrap: wrap; }
+.tag { display: inline-block; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; color: #fff; background: #2d5a27; border-radius: 3px; padding: 2px 6px; text-decoration: none; }
+.xrefs { font-size: 0.9rem; }
+
+@media (max-width: 560px) {
+    .top-nav { gap: 15px; margin-bottom: 26px; }
+    .top-nav a { font-size: 0.95rem; }
+    article { padding: 24px 20px; }
+    .btn { width: 100%; text-align: center; }
+    .fulltext p { text-align: left; }
+}
