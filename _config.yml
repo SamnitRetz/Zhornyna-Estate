@@ -1,0 +1,27 @@
+# Налаштування Jekyll для zhornyna.estate (GitHub Pages)
+title: "Чайна плантація Жорнина"
+description: "Zhornyna Estate — перша та єдина чайна плантація України. Мукачево, біля с. Лавки, Закарпаття."
+url: "https://zhornyna.estate"
+baseurl: ""
+lang: uk
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+# Сторінки оцифрованих статей: /archive/ZPP-DOC-XXXX/
+# Текст статті — у _archive/ZPP-DOC-XXXX.md, усі дані про працю — у _data/works.yml.
+collections:
+  archive:
+    output: true
+    permalink: /archive/:name/  # у кожному файлі задаємо permalink явно, щоб зберегти великі літери ZPP-DOC
+
+kramdown:
+  # Лапки й апострофи лишаємо як в оригіналі (без автозаміни на «типографські»)
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

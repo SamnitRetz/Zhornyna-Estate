@@ -1,0 +1,2 @@
+{%- comment -%} Посилання на працю: на сторінку статті, якщо оцифрована, інакше на запис у бібліографії {%- endcomment -%}
+{%- if include.w.zpp -%}/archive/{{ include.w.zpp }}/{%- else -%}/bibliography/#{{ include.w.key }}{%- endif -%}

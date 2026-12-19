@@ -1,0 +1,36 @@
+---
+layout: base
+title: "Бібліографія: чай в Україні"
+nav: bibliography
+description: "Бібліографія праць про чай в Україні в хронологічному порядку: оцифровані статті архіву Zhornyna Plantation Project, посилання на онлайн-копії в репозиторіях університетів."
+---
+{%- assign works = site.data.works | sort: "year" %}
+<article>
+    <div class="doc-id">Zhornyna Plantation Project</div>
+    <h1>Бібліографія</h1>
+    <p class="lead">Праці про чай в Україні в хронологічному порядку. Опис — за ДСТУ 8302:2015, мовою оригіналу. Позначка «Архів» веде на сторінку оцифрованої статті з повним текстом і PDF.</p>
+
+    <ol class="biblio">
+    {%- for w in works %}
+        <li id="{{ w.key }}">
+            <span class="year">{{ w.year }}</span>
+            {{ w.citation }}
+            {%- if w.annotation %}
+            <div class="annot">{{ w.annotation }}</div>
+            {%- endif %}
+            {%- if w.zpp or w.links %}
+            <div class="links">
+                {%- if w.zpp %}
+                <a class="tag" href="/archive/{{ w.zpp }}/">Архів · {{ w.zpp }}</a>
+                {%- endif %}
+                {%- for l in w.links %}
+                <a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>
+                {%- endfor %}
+            </div>
+            {%- endif %}
+        </li>
+    {%- endfor %}
+    </ol>
+
+    <p class="rights">Бібліографію укладає Максим Малигін, Zhornyna Plantation Project. Доповнення й уточнення: <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>.</p>
+</article>

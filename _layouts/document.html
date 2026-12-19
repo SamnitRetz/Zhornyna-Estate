@@ -1,0 +1,76 @@
+---
+layout: base
+og_type: article
+---
+{%- assign w = site.data.works | where: "key", page.key | first %}
+<article>
+    <div class="doc-id">Zhornyna Plantation Project · Архів документів · {{ w.zpp }}</div>
+    <h1>{{ w.title }}</h1>
+    <p class="author">{{ w.byline }}, {{ w.year }}</p>
+
+    <p class="lead">{{ w.annotation }}</p>
+
+    <h2>Джерело публікації</h2>
+    <p>{{ w.container }}. – {{ w.year }}. – № {{ w.issue }}. – С. {{ w.pages }}.</p>
+
+    <h2>Як цитувати</h2>
+    <p class="cite">{{ w.citation }}</p>
+
+    <h2>Завантажити</h2>
+    <div class="downloads">
+    {%- for f in w.files %}
+        <div class="dl">
+            <div class="dl-text">
+                <strong>{{ f.name }}</strong>
+                <span>{{ f.details }} · {{ f.id }}</span>
+                <div class="hash">SHA-256: {{ f.sha256 }}</div>
+            </div>
+            <a class="btn" href="{{ f.file }}" download>Завантажити PDF</a>
+        </div>
+    {%- endfor %}
+    </div>
+    <p class="muted" style="margin-top:10px">Контрольні суми одним файлом: <a class="inline" href="SHA256SUMS.txt">SHA256SUMS.txt</a>. Якщо сума завантаженого файлу збігається з наведеною тут, це саме той файл, що опублікований на цій сторінці.</p>
+
+    <h2 id="text">Повний текст</h2>
+    <div class="fulltext">
+        {{ content }}
+    </div>
+
+    {%- assign cited_by = site.data.works | where_exp: "x", "x.cites contains w.key" %}
+    {%- if w.cites or cited_by.size > 0 %}
+    <h2>Зв'язки в бібліографії</h2>
+    <div class="xrefs">
+        {%- if w.cites %}
+        <p><strong>Посилається на:</strong></p>
+        <ul>
+        {%- for k in w.cites %}{% assign c = site.data.works | where: "key", k | first %}
+            <li><a href="{% include work-link.html w=c %}">{{ c.citation }}</a></li>
+        {%- endfor %}
+        </ul>
+        {%- endif %}
+        {%- if cited_by.size > 0 %}
+        <p><strong>Цитується в:</strong></p>
+        <ul>
+        {%- for c in cited_by %}
+            <li><a href="{% include work-link.html w=c %}">{{ c.citation }}</a></li>
+        {%- endfor %}
+        </ul>
+        {%- endif %}
+    </div>
+    {%- endif %}
+
+    <h2>Примірник</h2>
+    <p>{{ w.holding }}</p>
+
+    <h2>Про цю електронну копію</h2>
+    <ul>
+    {%- for n in w.copy_notes %}
+        <li>{{ n }}</li>
+    {%- endfor %}
+    </ul>
+
+    <h2>Оцифрування та підготовка</h2>
+    <p>{{ w.digitized_by }}. Розміщено з некомерційною науково-освітньою метою. Авторські права належать автору або правонаступникам.</p>
+
+    <p class="rights">Авторські права на статтю належать її авторові або правонаступникам. Якщо ви правовласник і маєте заперечення чи доповнення, напишіть нам: <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>. Ми оперативно розглянемо звернення і за потреби вилучимо матеріал. <a href="/copyright/">Докладніше</a>.</p>
+</article>
