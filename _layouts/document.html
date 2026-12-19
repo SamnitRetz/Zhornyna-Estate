@@ -5,7 +5,7 @@ og_type: article
 {%- assign w = site.data.works | where: "key", page.key | first %}
 <article>
     <div class="doc-id">Zhornyna Plantation Project · Архів документів · {{ w.zpp }}</div>
-    <h1>{{ w.title }}</h1>
+    <h1{% if w.lang and w.lang != 'uk' %} lang="{{ w.lang }}"{% endif %}>{{ w.title }}</h1>
     <p class="author">{{ w.byline }}, {{ w.year }}</p>
 
     <p class="lead">{{ w.annotation }}</p>
@@ -38,7 +38,7 @@ og_type: article
     </div>
 
     <h2 id="text">Повний текст</h2>
-    <div class="fulltext">
+    <div class="fulltext"{% if w.lang and w.lang != 'uk' %} lang="{{ w.lang }}"{% endif %}>
         {{ content }}
     </div>
 
