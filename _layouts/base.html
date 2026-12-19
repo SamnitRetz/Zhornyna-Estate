@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="{{ page.lang | default: 'uk' }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,7 +16,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta property="og:type" content="{% if page.layout == 'document' %}article{% else %}website{% endif %}">
     <meta property="og:site_name" content="Zhornyna Estate">
-    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale" content="{% if page.lang == 'en' %}en_GB{% else %}uk_UA{% endif %}">
     <meta property="og:title" content="{{ page.og_title | default: page.title | escape }}">
     <meta property="og:description" content="{{ desc | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">

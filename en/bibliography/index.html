@@ -1,0 +1,38 @@
+---
+layout: base
+lang: en
+title: "Bibliography: English-language works on tea in Ukraine"
+nav: bibliography
+description: "English-language publications on tea growing in Ukraine and the Zhornyna tea plantation (Transcarpathia), newest first: references in APA 7th style, links to digitized copies in the Zhornyna Plantation Project archive."
+---
+{%- comment -%} Лише праці англійською (lang: en), опис citation_en за APA 7, найновіші вгорі. {%- endcomment -%}
+{%- assign works = site.data.works | where: "lang", "en" | sort: "year" | reverse %}
+<article>
+    <div class="doc-id">Zhornyna Plantation Project</div>
+    <h1>Bibliography</h1>
+    <p class="lead">English-language works on tea in Ukraine, newest first. References follow APA 7th edition. The “Archive” tag leads to the page of a digitized work with its full text and PDF. The full bibliography of all works, in their original languages, is in Ukrainian: <a class="inline" href="/bibliography/" lang="uk">Бібліографія</a>.</p>
+
+    <ol class="biblio">
+    {%- for w in works %}
+        <li id="{{ w.key }}">
+            <span class="year">{{ w.year }}</span>
+            {{ w.citation_en | default: w.citation }}
+            {%- if w.annotation_en %}
+            <div class="annot">{{ w.annotation_en }}</div>
+            {%- endif %}
+            {%- if w.zpp or w.links %}
+            <div class="links">
+                {%- if w.zpp %}
+                <a class="tag" href="/archive/{{ w.zpp }}/">Archive · {{ w.zpp }}</a>
+                {%- endif %}
+                {%- for l in w.links %}
+                <a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label_en | default: l.label }}</a>
+                {%- endfor %}
+            </div>
+            {%- endif %}
+        </li>
+    {%- endfor %}
+    </ol>
+
+    <p class="rights">Compiled by Maksym Malyhin, Zhornyna Plantation Project. Additions and corrections: <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>.</p>
+</article>

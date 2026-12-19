@@ -11,10 +11,12 @@
 #   title        — назва мовою оригіналу; title_en — англійська назва
 #   container, volume, issue, pages — джерело публікації
 #   citation     — бібліографічний опис за ДСТУ 8302:2015 (мовою оригіналу)
+#   citation_en  — для праць англійською: опис за APA 7 (HTML, <i> для курсиву) для /en/bibliography/
+#   annotation_en — для праць англійською: анотація англійською для /en/bibliography/
 #   annotation   — коротка анотація (1–2 речення)
 #   zpp          — номер документа архіву, якщо праця оцифрована (тоді є сторінка /archive/<zpp>/)
 #   doi          — DOI без префікса (10.xxxx/…); у описі стає активним посиланням https://doi.org/…
-#   links        — зовнішні онлайн-копії: [{label, url}]
+#   links        — зовнішні онлайн-копії: [{label, label_en, url}] (label_en — підпис для /en/bibliography/)
 #   cites        — ключі праць, на які посилається ця праця («цитується в» будується автоматично)
 #   note         — службова примітка (на сайті не показується)
 
@@ -188,10 +190,46 @@
   doi: "10.1515/9783110758573-038"
   citation: "Fedosova K., Malyhin M. H.6 Ukrainian tea habits and traditions. Tea Cultures of Europe: Heritage and Hospitality / ed. by H. Bohne. Berlin ; Boston : De Gruyter, 2024. P. 469–474. DOI: 10.1515/9783110758573-038."
   annotation: "Розділ колективної монографії про чайні культури Європи: чайні звички й традиції в Україні."
+  citation_en: "Fedosova, K., &amp; Malyhin, M. (2024). H.6 Ukrainian tea habits and traditions. In H. Bohne (Ed.), <i>Tea cultures of Europe: Heritage and hospitality</i> (pp. 469–474). De Gruyter. <a class=\"inline\" href=\"https://doi.org/10.1515/9783110758573-038\">https://doi.org/10.1515/9783110758573-038</a>"
+  annotation_en: "A chapter of the collective volume on European tea cultures: tea habits and traditions in Ukraine."
   links:
     - label: "Сторінка розділу у видавця (De Gruyter, повний текст за передплатою)"
+      label_en: "Chapter page at the publisher (De Gruyter, full text by subscription)"
       url: "https://www.degruyterbrill.com/document/doi/10.1515/9783110758573-038/html"
   note: "Дані звірено зі сторінками De Gruyter 19.12.2026. Анотація — чернетка, уточнити з Максимом."
+
+- key: malyhin-achasov-adamenko-2026
+  year: 2026
+  lang: en
+  authors: ["Malyhin, M. S.", "Achasov, A. B.", "Adamenko, M. A."]
+  byline: "M. S. Malyhin, A. B. Achasov, M. A. Adamenko"
+  title: "Multifunctionality of the \"Shyrokyi\" local protected tract (Transcarpathia) in the context of conserving the unique Camellia sinensis (L.) Kuntze population"
+  container: "Охорона довкілля"
+  source: "Охорона довкілля : зб. наук. статей XXII Всеукр. наук. Таліївських читань (30 жовт. 2026 р.). – Харків : ХНУ імені В. Н. Каразіна, 2026. – С. 87–90."
+  pages: "87–90"
+  firstpage: "87"
+  lastpage: "90"
+  udc: "502.4(477.87):581.522.4:633.72"
+  citation: "Malyhin M. S., Achasov A. B., Adamenko M. A. Multifunctionality of the \"Shyrokyi\" local protected tract (Transcarpathia) in the context of conserving the unique Camellia sinensis (L.) Kuntze population. Охорона довкілля : зб. наук. статей XXII Всеукр. наук. Таліївських читань. Харків : ХНУ імені В. Н. Каразіна, 2026. С. 87–90."
+  citation_en: "Malyhin, M. S., Achasov, A. B., &amp; Adamenko, M. A. (2026). Multifunctionality of the “Shyrokyi” local protected tract (Transcarpathia) in the context of conserving the unique <i>Camellia sinensis</i> (L.) Kuntze population. In <i>Okhorona dovkillia [Environmental protection]: Proceedings of the 22nd All-Ukrainian Scientific Taliiv Readings</i> (pp. 87–90). V. N. Karazin Kharkiv National University."
+  annotation: "Заказник «Широкий» біля Мукачева: історія створення, стан чайних насаджень як найморозостійкішої культури чаю у світі, відновлення плантації волонтерським проєктом «Чайна плантація Жорнина» з 2019 року та функції заказника як об’єкта ПЗФ."
+  annotation_en: "The “Shyrokyi” protected tract near Mukachevo: its history, the state of the world’s most winter-hardy tea planting, its revitalization by the volunteer project “Zhornyna Tea Plantation” since 2019, and the tract’s functions as an object of the Nature Reserve Fund of Ukraine."
+  about: ["Camellia sinensis", "чай", "заказник «Широкий»", "Закарпаття", "природно-заповідний фонд", "збереження популяції", "Жорнина"]
+  cites: [malyhin-achasov-2024, besehanych-serbin-2010]
+  zpp: ZPP-DOC-2100
+  holding: "Електронне видання збірника (PDF) Навчально-наукового інституту екології, зеленої енергетики та сталого розвитку ХНУ імені В. Н. Каразіна. ISBN 978-966-285-679-8."
+  files:
+    - name: "Стаття зі збірника (PDF)"
+      id: ZPP-DOC-2100
+      details: "PDF/A · 7 с. (титул, титульний аркуш і вихідні дані збірника, с. 87–90) · 402 КБ"
+      file: "ZPP-DOC-2100_Malyhin-Achasov-Adamenko-2026_Multifunctionality-of-Shyrokyi-tract.pdf"
+      sha256: "8a62a55ee361b090cfce08a90381d3454bfdcc2d3c93b220b34cbf5a66576074"
+  digitized_by: "Максим Малигін, Zhornyna Plantation Project, 2026"
+  copy_notes:
+    - "Сторінки 87–90 взято з електронного збірника (PDF, створений у Google Docs) без змін: текст оригінальний, не розпізнаний. Додано титульний аркуш збірника й сторінку з його вихідними даними."
+    - "Для відповідності PDF/A у файл вбудовано шрифти, кольори переведено в RGB; верстку й текст не змінено."
+    - "Розміщено за згодою всіх трьох авторів."
+  note: "Перша стаття англомовної серії ZPP-DOC-2100+. Посилається також на неоцифровані праці: Красовський та ін. 2026 (Полтава, с. 130–136 і 209–212, DOI 10.5281/zenodo.20266140)."
 
 - key: malyhin-achasov-2024
   year: 2024
