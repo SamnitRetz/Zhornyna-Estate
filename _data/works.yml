@@ -177,6 +177,20 @@
     - "Набраний варіант (ZPP-DOC-0102-T) відтворює оригінал повністю, зі збереженням орфографії та пунктуації, зокрема «Thea sinesis» у назві статті та «2.11», «4.15» у стовпці lim таблиці."
   note: "Посилається також на неоцифровані праці: Бубряк 1956 (Научные записки УжДУ, т. XVII), Бубряк 1979 (Морозостійкість південних і субтропічних деревних рослин Закарпаття), Вільчинський, Бедриковська 1956, Мандрик 1957, Бахтадзе 1948, Гугиев, Мосияш 1977, Краснов 1912."
 
+- key: fedosova-malyhin-2024
+  year: 2024
+  lang: en
+  authors: ["Fedosova, K.", "Malyhin, M."]
+  title: "H.6 Ukrainian tea habits and traditions"
+  container: "Tea Cultures of Europe: Heritage and Hospitality"
+  pages: "469–474"
+  citation: "Fedosova K., Malyhin M. H.6 Ukrainian tea habits and traditions. Tea Cultures of Europe: Heritage and Hospitality / ed. by H. Bohne. Berlin ; Boston : De Gruyter, 2024. P. 469–474. DOI: 10.1515/9783110758573-038."
+  annotation: "Розділ колективної монографії про чайні культури Європи: чайні звички й традиції в Україні."
+  links:
+    - label: "Сторінка розділу у видавця (De Gruyter, повний текст за передплатою)"
+      url: "https://www.degruyterbrill.com/document/doi/10.1515/9783110758573-038/html"
+  note: "Дані звірено зі сторінками De Gruyter 19.12.2026. Анотація — чернетка, уточнити з Максимом."
+
 - key: malyhin-achasov-2024
   year: 2024
   lang: uk
