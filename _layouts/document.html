@@ -14,7 +14,7 @@ og_type: article
     <p>{% if w.source %}{{ w.source }}{% else %}{{ w.container }}. – {{ w.year }}. – № {{ w.issue }}. – С. {{ w.pages }}.{% endif %}</p>
 
     <h2>Як цитувати</h2>
-    <p class="cite">{{ w.citation }}</p>
+    <p class="cite">{% include citation.html w=w %}</p>
 
     <h2>Завантажити</h2>
     <div class="downloads">
@@ -50,7 +50,7 @@ og_type: article
         <p><strong>Посилається на:</strong></p>
         <ul>
         {%- for k in w.cites %}{% assign c = site.data.works | where: "key", k | first %}
-            <li><a href="{% include work-link.html w=c %}">{{ c.citation }}</a></li>
+            <li><a href="{% include work-link.html w=c %}">{% include citation.html w=c nolink=true %}</a></li>
         {%- endfor %}
         </ul>
         {%- endif %}
@@ -58,7 +58,7 @@ og_type: article
         <p><strong>Цитується в:</strong></p>
         <ul>
         {%- for c in cited_by %}
-            <li><a href="{% include work-link.html w=c %}">{{ c.citation }}</a></li>
+            <li><a href="{% include work-link.html w=c %}">{% include citation.html w=c nolink=true %}</a></li>
         {%- endfor %}
         </ul>
         {%- endif %}

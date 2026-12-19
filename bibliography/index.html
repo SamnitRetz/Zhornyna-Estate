@@ -14,7 +14,7 @@ description: "Бібліографія праць про чай в Україн�
     {%- for w in works %}
         <li id="{{ w.key }}">
             <span class="year">{{ w.year }}</span>
-            {{ w.citation }}
+            {% include citation.html w=w %}
             {%- if w.annotation %}
             <div class="annot">{{ w.annotation }}</div>
             {%- endif %}
