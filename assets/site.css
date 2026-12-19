@@ -83,3 +83,11 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext .en-author { text-align: right; font-style: italic; text-indent: 0; }
 /* Знаки, яких немає в скані й відновлених за змістом */
 .restored { color: #8d8d8d; }
+
+/* ZPP-DOC-0103: схема поля, зірочки-розділювач, назви рядків таблиці */
+.fulltext figure.scheme { margin: 1.5em auto; max-width: 420px; text-align: center; }
+.fulltext figure.scheme img { width: 100%; height: auto; display: block; }
+.fulltext figure.scheme figcaption { font-size: .85em; color: #6b6b6b; margin-top: .5em; }
+.fulltext p.stars { text-align: center; text-indent: 0; letter-spacing: .3em; }
+.fulltext table.data th.name { text-align: left; font-weight: normal; white-space: normal; min-width: 8em; }
+.fulltext table.data.compact th, .fulltext table.data.compact td { padding: 2px 2px; }
