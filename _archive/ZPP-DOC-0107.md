@@ -72,7 +72,7 @@ permalink: /archive/ZPP-DOC-0107/
 <li value="5">Сербін А. Г., Сіра Л. М., Слободянюк Т. О. Фармацевтична ботаніка : підруч. / за ред. Л. М. Сірої. Вінниця : НОВА КНИГА, 2007. С. 168.</li>
 <li value="6"><span class="page-mark" id="p136">[с.&nbsp;136]</span> Чхаїдзе І. І. Культура чаю в Закарпатті / Акад. наук СРСР. Москва : Вид-во Акад. наук СРСР, 1953. 56 с.</li>
 <li value="7"><a href="/bibliography/#van-driem-2019">Driem G. van. The Tale of Tea : A Comprehensive History of Tea from Prehistoric Times to the Present Day. Leiden ; Boston : Brill, 2019. 904 p.</a></li>
-<li value="8">Koerner L. Linnaeus: nature and nation. Cambridge ; London : Harvard University Press, 1999. 298 p.</li>
+<li value="8"><a href="/bibliography/#koerner-1999">Koerner L. Linnaeus: nature and nation. Cambridge ; London : Harvard University Press, 1999. 298 p.</a></li>
 <li value="9">Oliveira A. P., Guimaraes A. L., Oliveira Junior R. G., Quintans J. S. S. et al. Camellia sinensis (L.) Kuntze: A Review of Chemical and Nutraceutical Properties. Natural products : research reviews / ed. V. K. Gupta. India : Daya Publishing House, 2016, Vol. 4. 21–62.</li>
 <li value="10"><a href="/bibliography/#fedosova-malyhin-2024">Tea cultures of Europe: heritage and hospitality : Arts &amp; Venues | Teaware &amp; Samovars | Culinary &amp; Ceremonies / edited by Hartwig Bohne. Berlin ; Boston : De Gruyter, 2024. 518 p.</a></li>
 </ol>

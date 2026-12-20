@@ -350,7 +350,7 @@
   citation: "Красовський В. В., Малигін М. С., Черняк Т. В., Дяченко-Богун М. М., Федько Р. М. Чайна плантація під Мукачево – історія створення, сучасний стан та перспективи використання в інтродукційному процесі. Біорізноманіття: теорія, практика та методичні аспекти вивчення у закладах освіти : матеріали всеукр. наук.-практ. конф. (м. Полтава, 22 квіт. 2026 р.). Полтава : ПНПУ імені В. Г. Короленка, 2026. С. 130–136."
   annotation: "Історія дослідних посадок чаю під Мукачевом (1949), закриття робіт 1959 року, відновлення волонтерами єдиної збереженої ділянки (близько 400 кущів) і значення плантації для інтродукції субтропічних культур та створення колекцій ex situ."
   about: ["Camellia sinensis", "чай", "інтродукція", "Мукачево", "урочище «Широкий»", "Закарпаття", "Жорнина", "історія чайної плантації"]
-  cites: [krasovskyi-cherniak-2021, van-driem-2019, fedosova-malyhin-2024]
+  cites: [krasovskyi-cherniak-2021, van-driem-2019, koerner-1999, fedosova-malyhin-2024]
   zpp: ZPP-DOC-0107
   researchgate:
     - url: "https://www.researchgate.net/publication/414047348_Cajna_plantacia_pid_Mukacevo_-_istoria_stvorenna_sucasnij_stan_ta_perspektivi_vikoristanna_v_introdukcijnomu_procesi"
@@ -432,6 +432,18 @@
   annotation: "Фундаментальна монографія з історії чаю від доісторичних часів до сьогодення: походження й поширення культури чаю, назви чаю в мовах світу, шляхи торгівлі та чайні традиції різних країн."
   annotation_en: "A comprehensive monograph on the history of tea from prehistoric times to the present: the origins and spread of tea cultivation, the names of tea in the world's languages, trade routes and tea traditions of different countries."
   note: "Додано 20.12.2026 на прохання Максима як джерело статті ZPP-DOC-0107 (джерело 7). Бібліографічні дані: каталог Texas A&M (xx, 904 p.), репозиторій BORIS Бернського ун-ту (DOI 10.1163/9789004393608); DOI веде на сторінку Brill (перевірено 20.12.2026). Анотація — чернетка."
+
+- key: koerner-1999
+  year: 1999
+  lang: en
+  authors: ["Koerner, L."]
+  title: "Linnaeus: Nature and Nation"
+  doi: "10.4159/9780674039698"
+  citation: "Koerner L. Linnaeus: Nature and Nation. Cambridge, MA ; London : Harvard University Press, 1999. 298 p. DOI: 10.4159/9780674039698."
+  citation_en: "Koerner, L. (1999). <i>Linnaeus: Nature and nation</i>. Harvard University Press. <a class=\"inline\" href=\"https://doi.org/10.4159/9780674039698\">https://doi.org/10.4159/9780674039698</a>"
+  annotation: "Біографія Карла Ліннея в контексті економічних ідей Швеції XVIII ст.: спроби акліматизувати в північному кліматі тропічні й субтропічні рослини, зокрема чай, щоб замінити імпорт."
+  annotation_en: "A biography of Carl Linnaeus in the context of 18th-century Swedish economic thought: his attempts to acclimatize tropical and subtropical plants, tea among them, in a northern climate to replace imports."
+  note: "Додано 20.12.2026 за згодою Максима як джерело 8 статті ZPP-DOC-0107. Дані: Open Library (Cambridge, Mass., 1999, 298 p., ISBN 0-674-09745-9); DOI — ел. видання HUP на De Gruyter Brill (повний текст за передплатою), перевірено 20.12.2026. Анотація — чернетка."
 
 - key: besehanych-serbin-2010
   year: 2010
