@@ -18,16 +18,7 @@ description: "Бібліографія праць про чай в Україн�
             {%- if w.annotation %}
             <div class="annot">{{ w.annotation }}</div>
             {%- endif %}
-            {%- if w.zpp or w.links %}
-            <div class="links">
-                {%- if w.zpp %}
-                <a class="tag" href="/archive/{{ w.zpp }}/">Архів · {{ w.zpp }}</a>
-                {%- endif %}
-                {%- for l in w.links %}
-                <a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>
-                {%- endfor %}
-            </div>
-            {%- endif %}
+            {%- include work-links.html w=w %}
         </li>
     {%- endfor %}
     </ol>

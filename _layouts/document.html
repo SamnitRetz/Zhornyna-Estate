@@ -15,6 +15,9 @@ og_type: article
 
     <h2>Як цитувати</h2>
     <p class="cite">{% include citation.html w=w %}</p>
+    {%- if w.researchgate %}
+    {%- include work-links.html w=w only_rg=true %}
+    {%- endif %}
 
     <h2>Завантажити</h2>
     <div class="downloads">
@@ -41,6 +44,18 @@ og_type: article
     <div class="fulltext"{% if w.lang and w.lang != 'uk' %} lang="{{ w.lang }}"{% endif %}>
         {{ content }}
     </div>
+
+    {%- if w.uk_text %}
+    <h2 id="uk">Авторський український текст (для ознайомлення)</h2>
+    <div class="uk-note">
+        <p>Це авторський український текст статті, наданий авторами. Він ідентичний за змістом опублікованій англомовній статті й подається <strong>лише для ознайомлення</strong>.</p>
+        <p>Джерелом для цитування є тільки англомовна публікація: {% include citation.html w=w %}</p>
+    </div>
+    {%- capture uk_md %}{% include {{ w.uk_text }} %}{% endcapture %}
+    <div class="fulltext" lang="uk">
+        {{ uk_md | markdownify }}
+    </div>
+    {%- endif %}
 
     {%- assign cited_by = site.data.works | where_exp: "x", "x.cites contains w.key" %}
     {%- if w.cites or cited_by.size > 0 %}

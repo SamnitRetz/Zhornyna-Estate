@@ -20,16 +20,7 @@ description: "English-language publications on tea growing in Ukraine and the Zh
             {%- if w.annotation_en %}
             <div class="annot">{{ w.annotation_en }}</div>
             {%- endif %}
-            {%- if w.zpp or w.links %}
-            <div class="links">
-                {%- if w.zpp %}
-                <a class="tag" href="/archive/{{ w.zpp }}/">Archive · {{ w.zpp }}</a>
-                {%- endif %}
-                {%- for l in w.links %}
-                <a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label_en | default: l.label }}</a>
-                {%- endfor %}
-            </div>
-            {%- endif %}
+            {%- include work-links.html w=w lang="en" %}
         </li>
     {%- endfor %}
     </ol>
