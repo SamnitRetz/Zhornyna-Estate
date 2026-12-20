@@ -9,6 +9,7 @@ permalink: /archive/ZPP-DOC-0104/
 {::comment}
 Повний текст тез. Текст узято з електронного збірника (PDF із Word) без змін; орфографію й пунктуацію оригіналу збережено,
 зокрема подвійну нумерацію 4 і 5 у списку літератури.
+Посилання у списку джерел перевірено 20.12.2026: вони клікабельні, дата звернення — дата нашої перевірки (у PDF лишається дата з оригіналу).
 {:/comment}
 
 УДК 504.05 : 633.72 : 574
@@ -52,15 +53,15 @@ permalink: /archive/ZPP-DOC-0104/
 
 <ol class="refs">
 <li value="1">Bermúdez, S. et al., 2024. Global Market Report: Tea prices and sustainability, IISD. Canada.</li>
-<li value="2">Production/Yield quantities of Green tea (not fermented), black tea (fermented) and partly fermented tea. FAOSTAT : веб-сайт. URL: https://www.fao.org/faostat/en (дата звернення: 04.04.2024).</li>
+<li value="2">Production/Yield quantities of Green tea (not fermented), black tea (fermented) and partly fermented tea. FAOSTAT : веб-сайт. URL: <a href="https://www.fao.org/faostat/en">https://www.fao.org/faostat/en</a> (дата звернення: 20.12.2026).</li>
 <li value="3"><span class="page-mark" id="p50">[с.&nbsp;50]</span> Driem Gvan. The tale of tea: A comprehensive history of tea from prehistoric times to the present day. Leiden: Brill; 2020. 904 с.</li>
-<li value="4">Tea Grown in Europe Association. EuT : веб-сайт. URL: https://tea-grown-in-europe.eu/ (дата звернення: 04.04.2024).</li>
+<li value="4">Tea Grown in Europe Association. EuT : веб-сайт. URL: <a href="https://tea-grown-in-europe.eu/">https://tea-grown-in-europe.eu/</a> (дата звернення: 20.12.2026).</li>
 <li value="5">Mazerolle та ін. Tea Cultivation in Europe. Association “Tea Grown in Europe” 2018. (особисте повідомлення).</li>
 <li value="4"><a href="/bibliography/#bubriak-1998">Бубряк І. І. Культура чаю на Закарпатті – 50 років. Науковий вісник Ужгородського університету. Сер. Біологія. 1998. № 5. С. 81-83.</a></li>
 <li value="5"><a href="/bibliography/#bubriak-1995">Бубряк І. І. Історія і стан вирощування чайного куща в Закарпатті. Науковий вісник Ужгородського університету. Сер. Біологія. 1995. № 2. С. 69-70.</a></li>
 <li value="6"><a href="/bibliography/#komendar-kivezhdi-1998">Комендар В.І., Ківежді М.М. До вивчення біології насіннєвого розмноження THEA SINESIS L., що акліматизована в Закарпатській області. Науковий вісник Ужгородського університету. Сер. Біологія. 1998. № 5. С. 32-34.</a></li>
-<li value="7">Широкий. Заповідне урочище місцевого значення. Система моніторингу довкілля Закарпатської області : веб-сайт. URL: https://ecozakarpat.net.ua/parks/zapovidnie-urochishchie-mistsievogho-znachiennia-shirokii (дата звернення: 04.04.2024).</li>
-<li value="8">What is speciality tea? Our defenition of speciality tea. ESTA : веб-сайт. URL: https://specialityteaeurope.com/ (дата звернення: 04.04.2024).</li>
+<li value="7">Широкий. Заповідне урочище місцевого значення. Система моніторингу довкілля Закарпатської області : веб-сайт. URL: <a href="https://ecozakarpat.net.ua/parks/zapovidnie-urochishchie-mistsievogho-znachiennia-shirokii">https://ecozakarpat.net.ua/parks/zapovidnie-urochishchie-mistsievogho-znachiennia-shirokii</a> (дата звернення: 20.12.2026).</li>
+<li value="8">What is speciality tea? Our defenition of speciality tea. ESTA : веб-сайт. URL: <a href="https://specialityteaeurope.com/">https://specialityteaeurope.com/</a> (дата звернення: 20.12.2026).</li>
 <li value="9">Baskali-Bouregaa N., Milliand M.L., Mauffrey S., Chabert E., Forrestier M., Gilon N. Tea geographical origin explained by LIBS elemental profile combined to isotopic information. Talanta. 2020. 211. C. 120674.</li>
 <li value="10">Shuai M., Peng C., Niu H., Shao D., Hou R., Cai H. Recent techniques for the authentication of the geographical origin of tea leaves from camellia sinensis: A review. Food Chem. 2022. 374. C. 131713.</li>
 <li value="11">Girolametti F.; Annibaldi A.; Illuminati S.; Damiani E.; Carloni P.; Truzzi C. Essential and Potentially Toxic Elements (PTEs) Content in European Tea (Camellia sinensis) Leaves: Risk Assessment for Consumers. Molecules. 2023. 28. C. 3802-3822.</li>

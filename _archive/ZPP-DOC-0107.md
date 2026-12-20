@@ -8,7 +8,8 @@ permalink: /archive/ZPP-DOC-0107/
 ---
 {::comment}
 Повний текст статті. Текст узято з електронного збірника (PDF із Word) без змін; орфографію й пунктуацію оригіналу збережено.
-Рисунки подано підписами; самі фото — у PDF.
+Фото рисунків узято з PDF збірника без змін.
+Посилання у списку джерел перевірено 20.12.2026: вони клікабельні, дата звернення — дата нашої перевірки (у PDF лишається дата з оригіналу). Джерело 10 — це книга, де вміщено розділ Федосової й Малигіна; посилання веде на цей розділ у бібліографії (рішення Максима 20.12.2026).
 {:/comment}
 
 Як у давнину, так і нині найпопулярнішою рослиною родини Чаєві (Theaceae) є чай китайський (*Camellia sinensis* (L.) Kuntze). Це пов’язано з тим, що з його листків готують найпопулярніший у світі напій, який є потужним антиоксидантом, він зміцнює імунітет, покращує когнітивні функції та метаболізм, а також використовується як профілактичний засіб проти хвороб [5, 9]. У сучасному світі *C. sinensis* зберігає свою важливість як символ культури і є предметом досліджень та захоплень, адже чаювання у багатьох культурах присутнє як ознака гармонії, спокою та зміцнення соціальних зв’язків. Цей ритуал об’єднує людей, демонструючи повагу та гостинність [10].
@@ -21,8 +22,10 @@ permalink: /archive/ZPP-DOC-0107/
 
 <span class="page-mark" id="p132">[с.&nbsp;132]</span>
 
-*Рис. 1. Чайна плантація на Закарпатті, м. Мукачево (50-і роки).* (фото — у PDF)
-{: .figure-caption}
+<figure class="fig">
+<img src="/archive/ZPP-DOC-0107/fig-1.jpg" alt="Чайна плантація на Закарпатті, м. Мукачево (50-і роки)." width="800" height="521" loading="lazy">
+<figcaption>Рис. 1. Чайна плантація на Закарпатті, м. Мукачево (50-і роки).</figcaption>
+</figure>
 
 До 1953 року цей проєкт із вирощування чаю був під патронатом Академії наук СРСР (якій підпорядковувалась і Українська академія наук), для чого в 1950 році була створена Об’єднана комплексна експедиція з розвитку культури *C. sinensis*. Основним дослідницьким центром був Всесоюзний науково-дослідний інститут чаю та субтропічних культур в Грузії (Анесаулі), який у свій час відіграв ключову роль в акліматизації чайної культури, адже установа здійснювала не лише комплексні дослідження з селекції та агротехніки *C. sinensis*, а й проводила практичні досліди з поширення виду в інші регіони СРСР.
 
@@ -34,16 +37,22 @@ permalink: /archive/ZPP-DOC-0107/
 
 Наразі на чайній плантації зростає близько 400 рослин *C. sinensis*, кущі завдяки проведеному системному формуванню з року в рік поступово відполюються (рис. 2, рис. 3) та квітують масово з 2024 року (рис. 4) [2, 4].
 
-*Рис. 2. Ряди C. sinensis до початку робіт з відновлення. м. Мукачево, урочище «Широкий», 2016 р.* (фото — у PDF)
-{: .figure-caption}
+<figure class="fig">
+<img src="/archive/ZPP-DOC-0107/fig-2.jpg" alt="Ряди C. sinensis до початку робіт з відновлення. м. Мукачево, урочище «Широкий», 2016 р." width="390" height="384" loading="lazy">
+<figcaption>Рис. 2. Ряди <i>C. sinensis</i> до початку робіт з відновлення. м. Мукачево, урочище «Широкий», 2016 р.</figcaption>
+</figure>
 
-*Рис. 3. Загальний вигляд відновленої ділянки з рослинами C. sinensis. м. Мукачево, урочище «Широкий», 2023 р.* (фото — у PDF)
-{: .figure-caption}
+<figure class="fig">
+<img src="/archive/ZPP-DOC-0107/fig-3.jpg" alt="Загальний вигляд відновленої ділянки з рослинами C. sinensis. м. Мукачево, урочище «Широкий», 2023 р." width="637" height="387" loading="lazy">
+<figcaption>Рис. 3. Загальний вигляд відновленої ділянки з рослинами <i>C. sinensis</i>. м. Мукачево, урочище «Широкий», 2023 р.</figcaption>
+</figure>
 
 <span class="page-mark" id="p134">[с.&nbsp;134]</span>
 
-*Рис. 4. Квітування C. sinensis. м. Мукачево, урочище «Широкий», 2024 р.* (фото — у PDF)
-{: .figure-caption}
+<figure class="fig">
+<img src="/archive/ZPP-DOC-0107/fig-4.jpg" alt="Квітування C. sinensis. м. Мукачево, урочище «Широкий», 2024 р." width="800" height="521" loading="lazy">
+<figcaption>Рис. 4. Квітування <i>C. sinensis</i>. м. Мукачево, урочище «Широкий», 2024 р.</figcaption>
+</figure>
 
 Варто зазначити, що нині питання збереження колекції рослин *C. sinensis* знаходиться переважно у площині громадської підтримки та приватних ініціатив, адже саме волонтери самостійно закривають потреби у підготовці до експонування чайної плантації широкому загалу.
 
@@ -57,13 +66,13 @@ permalink: /archive/ZPP-DOC-0107/
 
 <ol>
 <li value="1">Біологічний словник / за ред. І. Г. Підоплічка, К. М. Ситника, Р. В. Чаговця. Головна редакція УРЕ, 1974. 552 с.</li>
-<li value="2">Клим-Кашуба Т. «Червений Шаркань»: як на горі під Мукачевом китайський чай вирощують. Varosh. 2024. 6 верес. URL: <a href="https://varosh.com.ua/miscya/chervenyj-sharkan-yak-na-gori-pid-mukachevom-kytajskyj-chaj-vyroshhuyut/?fbclid=IwY2xjawMii8ZleHRuA2FlbQIxMQABHm6Hy9KDoKngxf-dPdGONz11Pf3rpDvssdNDQUVNL5tdFr8m_ShQkzktpOop_aem_yDPcS4Ql2rB4yYEZKnm9aw" class="long-url">https://varosh.com.ua/miscya/chervenyj-sharkan-yak-na-gori-pid-mukachevom-kytajskyj-chaj-vyroshhuyut/?fbclid=IwY2xjawMii8ZleHRuA2FlbQIxMQABHm6Hy9KDoKngxf-dPdGONz11Pf3rpDvssdNDQUVNL5tdFr8m_ShQkzktpOop_aem_yDPcS4Ql2rB4yYEZKnm9aw</a> (дата звернення: 01.09.2025).</li>
-<li value="3">Красовський В. В., Черняк Т. В. Перспективи збагачення колекції субтопічних плодових культур Хорольського ботанічного саду Camellia sinensis (L.) Kuntze. Основні, малопоширені і нетрадиційні види рослин – від вивчення до освоєння (сільськогосподарські і біологічні науки) : матеріали V міжнар. наук.-практ. конф. (у рамках VІ наукового форуму «Науковий тиждень у Крутах – 2021» с. Крути, Чернігівська обл., 11 березня 2021 р.). Крути, 2021. Т. 2. С. 33–37.</li>
-<li value="4">Криворучко Л. ВідЧАЙдушно. Куншт. 2019. 16 верес. URL: <a href="https://www.kunsht.com.ua/articles/vidchajdushno?fbclid=IwY2xjawMivfNleHRuA2FlbQIxMQABHlx7Vw8fwyyCcmCqYioNlzEYl8qNwE2Rlo_pj8wWnlg_cdWa9teHYL35htVO_aem_01nIXWwLgtHJQQX7MZsO3A" class="long-url">https://www.kunsht.com.ua/articles/vidchajdushno?fbclid=IwY2xjawMivfNleHRuA2FlbQIxMQABHlx7Vw8fwyyCcmCqYioNlzEYl8qNwE2Rlo_pj8wWnlg_cdWa9teHYL35htVO_aem_01nIXWwLgtHJQQX7MZsO3A</a> (дата звернення: 01.09.2025).</li>
+<li value="2">Клим-Кашуба Т. «Червений Шаркань»: як на горі під Мукачевом китайський чай вирощують. Varosh. 2024. 6 верес. URL: <a href="https://varosh.com.ua/miscya/chervenyj-sharkan-yak-na-gori-pid-mukachevom-kytajskyj-chaj-vyroshhuyut/?fbclid=IwY2xjawMii8ZleHRuA2FlbQIxMQABHm6Hy9KDoKngxf-dPdGONz11Pf3rpDvssdNDQUVNL5tdFr8m_ShQkzktpOop_aem_yDPcS4Ql2rB4yYEZKnm9aw" class="long-url">https://varosh.com.ua/miscya/chervenyj-sharkan-yak-na-gori-pid-mukachevom-kytajskyj-chaj-vyroshhuyut/?fbclid=IwY2xjawMii8ZleHRuA2FlbQIxMQABHm6Hy9KDoKngxf-dPdGONz11Pf3rpDvssdNDQUVNL5tdFr8m_ShQkzktpOop_aem_yDPcS4Ql2rB4yYEZKnm9aw</a> (дата звернення: 20.12.2026).</li>
+<li value="3"><a href="/bibliography/#krasovskyi-cherniak-2021">Красовський В. В., Черняк Т. В. Перспективи збагачення колекції субтопічних плодових культур Хорольського ботанічного саду Camellia sinensis (L.) Kuntze. Основні, малопоширені і нетрадиційні види рослин – від вивчення до освоєння (сільськогосподарські і біологічні науки) : матеріали V міжнар. наук.-практ. конф. (у рамках VІ наукового форуму «Науковий тиждень у Крутах – 2021» с. Крути, Чернігівська обл., 11 березня 2021 р.). Крути, 2021. Т. 2. С. 33–37.</a></li>
+<li value="4">Криворучко Л. ВідЧАЙдушно. Куншт. 2019. 16 верес. URL: <a href="https://www.kunsht.com.ua/articles/vidchajdushno?fbclid=IwY2xjawMivfNleHRuA2FlbQIxMQABHlx7Vw8fwyyCcmCqYioNlzEYl8qNwE2Rlo_pj8wWnlg_cdWa9teHYL35htVO_aem_01nIXWwLgtHJQQX7MZsO3A" class="long-url">https://www.kunsht.com.ua/articles/vidchajdushno?fbclid=IwY2xjawMivfNleHRuA2FlbQIxMQABHlx7Vw8fwyyCcmCqYioNlzEYl8qNwE2Rlo_pj8wWnlg_cdWa9teHYL35htVO_aem_01nIXWwLgtHJQQX7MZsO3A</a> (дата звернення: 20.12.2026).</li>
 <li value="5">Сербін А. Г., Сіра Л. М., Слободянюк Т. О. Фармацевтична ботаніка : підруч. / за ред. Л. М. Сірої. Вінниця : НОВА КНИГА, 2007. С. 168.</li>
 <li value="6"><span class="page-mark" id="p136">[с.&nbsp;136]</span> Чхаїдзе І. І. Культура чаю в Закарпатті / Акад. наук СРСР. Москва : Вид-во Акад. наук СРСР, 1953. 56 с.</li>
-<li value="7">Driem G. van. The Tale of Tea : A Comprehensive History of Tea from Prehistoric Times to the Present Day. Leiden ; Boston : Brill, 2019. 904 p.</li>
+<li value="7"><a href="/bibliography/#van-driem-2019">Driem G. van. The Tale of Tea : A Comprehensive History of Tea from Prehistoric Times to the Present Day. Leiden ; Boston : Brill, 2019. 904 p.</a></li>
 <li value="8">Koerner L. Linnaeus: nature and nation. Cambridge ; London : Harvard University Press, 1999. 298 p.</li>
 <li value="9">Oliveira A. P., Guimaraes A. L., Oliveira Junior R. G., Quintans J. S. S. et al. Camellia sinensis (L.) Kuntze: A Review of Chemical and Nutraceutical Properties. Natural products : research reviews / ed. V. K. Gupta. India : Daya Publishing House, 2016, Vol. 4. 21–62.</li>
-<li value="10">Tea cultures of Europe: heritage and hospitality : Arts &amp; Venues | Teaware &amp; Samovars | Culinary &amp; Ceremonies / edited by Hartwig Bohne. Berlin ; Boston : De Gruyter, 2024. 518 p.</li>
+<li value="10"><a href="/bibliography/#fedosova-malyhin-2024">Tea cultures of Europe: heritage and hospitality : Arts &amp; Venues | Teaware &amp; Samovars | Culinary &amp; Ceremonies / edited by Hartwig Bohne. Berlin ; Boston : De Gruyter, 2024. 518 p.</a></li>
 </ol>
