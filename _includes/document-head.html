@@ -59,5 +59,8 @@
 {%- if w.uk_text %},
       "workTranslation": {"@type": "CreativeWork", "inLanguage": "uk", "name": {{ w.uk_title | jsonify }}, "url": {{ base | append: "#uk" | jsonify }}, "description": "Авторський український текст, для ознайомлення; джерело для цитування — англомовна публікація"}
 {%- endif %}
+{%- if w.uk_translation %},
+      "workTranslation": {"@type": "CreativeWork", "inLanguage": "uk", "url": {{ base | append: "#uk" | jsonify }}, "description": "Український переклад, для ознайомлення; джерело для цитування — оригінал"}
+{%- endif %}
     }
     </script>

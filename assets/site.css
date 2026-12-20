@@ -112,3 +112,6 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .to-top.show { opacity: .85; pointer-events: auto; }
 .to-top:hover, .to-top:focus { opacity: 1; }
 @media print { .to-top { display: none; } }
+.fulltext p.signature { text-indent: 0; text-align: right; line-height: 1.45; margin-top: 10px; font-size: 0.95rem; }
+.fulltext p.signature strong { letter-spacing: 0.5px; }
+.fulltext p.signature-date { text-indent: 0; font-size: 0.95rem; }

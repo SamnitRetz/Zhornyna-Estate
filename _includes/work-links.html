@@ -8,7 +8,7 @@ ResearchGate — окремий рядок «Переглянути на Researc
 {%- if include.lang == "en" -%}{%- assign acc = "accessed:" -%}{%- assign arch = "Archive" -%}{%- assign rgl = "View on ResearchGate" -%}{%- assign ukl = "Ukrainian text (authors’ version, for reference)" -%}
 {%- else -%}{%- assign acc = "дата звернення:" -%}{%- assign arch = "Архів" -%}{%- assign rgl = "Переглянути на ResearchGate" -%}{%- assign ukl = "Авторський український текст (для ознайомлення)" -%}{%- endif -%}
 {%- unless include.only_rg %}
-{%- if w.zpp or w.links or w.uk_text %}
+{%- if w.zpp or w.links or w.uk_text or w.uk_translation %}
             <div class="links">
                 {%- if w.zpp %}
                 <a class="tag" href="/archive/{{ w.zpp }}/">{{ arch }} · {{ w.zpp }}</a>
@@ -16,6 +16,9 @@ ResearchGate — окремий рядок «Переглянути на Researc
                 {%- for l in w.links %}
                 <span><a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{% if include.lang == "en" %}{{ l.label_en | default: l.label }}{% else %}{{ l.label }}{% endif %}</a>{% if l.checked %} <span class="accessed">({{ acc }} {{ l.checked | date: "%d.%m.%Y" }})</span>{% endif %}</span>
                 {%- endfor %}
+                {%- if w.uk_translation and w.zpp %}
+                <a class="inline" href="/archive/{{ w.zpp }}/#uk" lang="uk">{% if include.lang == "en" %}Ukrainian translation (for reference){% else %}Український переклад (для ознайомлення){% endif %}</a>
+                {%- endif %}
                 {%- if w.uk_text and w.zpp %}
                 <a class="inline" href="/archive/{{ w.zpp }}/#uk" lang="uk">{{ ukl }}</a>
                 {%- endif %}
