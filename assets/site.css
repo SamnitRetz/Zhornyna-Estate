@@ -108,3 +108,7 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext .backrefs a { text-decoration: none; margin-right: 0.15em; }
 .fulltext ol li:target, .fulltext .cite-ref a:target { background: #fff3b0; transition: background 1s; }
 .fulltext ol li[id], .fulltext .cite-ref a[id] { scroll-margin-top: 30vh; }
+.to-top { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border-radius: 50%; background: #2d5a27; color: #fff; font-size: 22px; line-height: 44px; text-align: center; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.25); opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 50; }
+.to-top.show { opacity: .85; pointer-events: auto; }
+.to-top:hover, .to-top:focus { opacity: 1; }
+@media print { .to-top { display: none; } }
