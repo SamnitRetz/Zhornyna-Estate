@@ -33,5 +33,14 @@
         {{ content }}
         {% include footer.html %}
     </main>
+    <a href="#" class="to-top" id="to-top" aria-label="На початок сторінки" title="На початок сторінки">↑</a>
+    <script>
+    (function () {
+      var b = document.getElementById('to-top');
+      function f() { b.classList.toggle('show', window.scrollY > 600); }
+      window.addEventListener('scroll', f, { passive: true }); f();
+      b.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); history.replaceState(null, '', location.pathname + location.search); });
+    })();
+    </script>
 </body>
 </html>

@@ -57,6 +57,18 @@ og_type: article
     </div>
     {%- endif %}
 
+    {%- if w.uk_translation %}
+    <h2 id="uk">Український переклад (для ознайомлення)</h2>
+    <div class="uk-note">
+        <p>Переклад підготовлено в Zhornyna Plantation Project і подано <strong>лише для ознайомлення</strong>.</p>
+        <p>Джерелом для цитування є тільки оригінал: {% include citation.html w=w %}</p>
+    </div>
+    {%- capture tr_md %}{% include {{ w.uk_translation }} %}{% endcapture %}
+    <div class="fulltext" lang="uk">
+        {{ tr_md | markdownify }}
+    </div>
+    {%- endif %}
+
     {%- assign cited_by = site.data.works | where_exp: "x", "x.cites contains w.key" %}
     {%- if w.cites or cited_by.size > 0 %}
     <h2>Зв'язки в бібліографії</h2>
@@ -94,3 +106,4 @@ og_type: article
     <p>{{ w.digitized_by }}.</p>
 
 </article>
+<script src="/assets/refs.js" defer></script>
