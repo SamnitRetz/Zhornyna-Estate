@@ -1,0 +1,22 @@
+{%- comment -%}
+  Аналітика (налаштування в _config.yml):
+  - google_site_verification — код підтвердження Google Search Console (мета-тег);
+  - goatcounter — код сайту в GoatCounter (лічильник без cookies), звіти: https://КОД.goatcounter.com
+  Порожнє значення вимикає відповідний рядок.
+{%- endcomment -%}
+{%- if site.google_site_verification and site.google_site_verification != "" %}
+    <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{%- endif %}
+{%- if site.goatcounter and site.goatcounter != "" %}
+    <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>
+    // Відкриття PDF рахуємо окремою подією «pdf:/archive/…»: сам PDF лічильник не бачить.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      var u = new URL(a.getAttribute('href'), location.href);
+      if (u.host !== location.host || !/\.pdf$/i.test(u.pathname)) return;
+      window.goatcounter.count({ path: 'pdf:' + u.pathname, title: u.pathname.split('/').pop(), event: true });
+    });
+    </script>
+{%- endif %}

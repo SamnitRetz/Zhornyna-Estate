@@ -5,6 +5,12 @@ url: "https://zhornyna.estate"
 baseurl: ""
 lang: uk
 
+# Аналітика (див. _includes/analytics.html)
+# Код сайту в GoatCounter: звіти на https://zhornyna.goatcounter.com
+goatcounter: "zhornyna"
+# Google Search Console: вставити лише код із мета-тегу (content="…"), якщо підтверджуємо мета-тегом
+google_site_verification: ""
+
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
