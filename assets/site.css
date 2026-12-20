@@ -98,3 +98,5 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext h4 { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; letter-spacing: 1.2px; text-transform: uppercase; color: #2d5a27; margin: 22px 0 8px; }
 .fulltext h4.uk-title { font-family: Georgia, 'Times New Roman', serif; letter-spacing: 0; text-transform: none; color: inherit; }
 .fulltext p.figure-caption { text-indent: 0; text-align: center; font-size: 0.9rem; color: #555; }
+
+.fulltext a.long-url { word-break: break-all; }
