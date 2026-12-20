@@ -1,0 +1,36 @@
+{%- comment -%}
+Рядки посилань під записом бібліографії.
+include.lang = "en" — англомовна сторінка. Зовнішні посилання мають дату перевірки (checked):
+укр. — «(дата звернення: ДД.ММ.РРРР)» за ДСТУ 8302:2015; англ. — «(accessed: ДД.ММ.РРРР)».
+ResearchGate — окремий рядок «Переглянути на ResearchGate» (наукова мережа, не джерело).
+{%- endcomment -%}
+{%- assign w = include.w -%}
+{%- if include.lang == "en" -%}{%- assign acc = "accessed:" -%}{%- assign arch = "Archive" -%}{%- assign rgl = "View on ResearchGate" -%}{%- assign ukl = "Ukrainian text (authors’ version, for reference)" -%}
+{%- else -%}{%- assign acc = "дата звернення:" -%}{%- assign arch = "Архів" -%}{%- assign rgl = "Переглянути на ResearchGate" -%}{%- assign ukl = "Авторський український текст (для ознайомлення)" -%}{%- endif -%}
+{%- unless include.only_rg %}
+{%- if w.zpp or w.links or w.uk_text %}
+            <div class="links">
+                {%- if w.zpp %}
+                <a class="tag" href="/archive/{{ w.zpp }}/">{{ arch }} · {{ w.zpp }}</a>
+                {%- endif %}
+                {%- for l in w.links %}
+                <span><a class="inline" href="{{ l.url }}" target="_blank" rel="noopener">{% if include.lang == "en" %}{{ l.label_en | default: l.label }}{% else %}{{ l.label }}{% endif %}</a>{% if l.checked %} <span class="accessed">({{ acc }} {{ l.checked | date: "%d.%m.%Y" }})</span>{% endif %}</span>
+                {%- endfor %}
+                {%- if w.uk_text and w.zpp %}
+                <a class="inline" href="/archive/{{ w.zpp }}/#uk" lang="uk">{{ ukl }}</a>
+                {%- endif %}
+            </div>
+{%- endif %}
+{%- endunless %}
+{%- if w.researchgate %}
+            <div class="rg-line">
+            {%- if w.researchgate.size == 1 %}{% assign r = w.researchgate[0] %}
+                <a href="{{ r.url }}" target="_blank" rel="noopener">{{ rgl }}</a>{% if r.checked %} <span class="accessed">({{ acc }} {{ r.checked | date: "%d.%m.%Y" }})</span>{% endif %}
+            {%- else %}
+                {{ rgl }}:
+                {%- for r in w.researchgate %}
+                <a href="{{ r.url }}" target="_blank" rel="noopener">{% if include.lang == "en" %}{{ r.label_en | default: r.label }}{% else %}{{ r.label }}{% endif %}</a>{% if r.checked %} <span class="accessed">({{ acc }} {{ r.checked | date: "%d.%m.%Y" }})</span>{% endif %}{% unless forloop.last %} ·{% endunless %}
+                {%- endfor %}
+            {%- endif %}
+            </div>
+{%- endif %}

@@ -17,6 +17,11 @@
 #   zpp          — номер документа архіву, якщо праця оцифрована (тоді є сторінка /archive/<zpp>/)
 #   doi          — DOI без префікса (10.xxxx/…); у описі стає активним посиланням https://doi.org/…
 #   links        — зовнішні онлайн-копії: [{label, label_en, url}] (label_en — підпис для /en/bibliography/)
+#                  checked — дата останньої перевірки посилання (YYYY-MM-DD); на сайті — «(дата звернення: …)» за ДСТУ 8302
+#   researchgate — сторінки праці на ResearchGate (наукова мережа, не джерело): [{url, label, label_en, checked}];
+#                  показується рядком «Переглянути на ResearchGate» в обох бібліографіях і на сторінці статті
+#   uk_text      — для англомовної статті з авторським українським текстом: файл у _includes/uk-text/ (повний текст для ознайомлення;
+#                  джерело для цитування — лише англомовна публікація)
 #   cites        — ключі праць, на які посилається ця праця («цитується в» будується автоматично)
 #   note         — службова примітка (на сайті не показується)
 
@@ -196,6 +201,10 @@
     - label: "Сторінка розділу у видавця (De Gruyter, повний текст за передплатою)"
       label_en: "Chapter page at the publisher (De Gruyter, full text by subscription)"
       url: "https://www.degruyterbrill.com/document/doi/10.1515/9783110758573-038/html"
+      checked: 2026-12-20
+  researchgate:
+    - url: "https://www.researchgate.net/publication/380787716_H6_Ukrainian_tea_habits_and_traditions"
+      checked: 2026-12-20
   note: "Дані звірено зі сторінками De Gruyter 19.12.2026. Анотація — чернетка, уточнити з Максимом."
 
 - key: malyhin-achasov-adamenko-2026
@@ -215,8 +224,19 @@
   annotation: "Заказник «Широкий» біля Мукачева: історія створення, стан чайних насаджень як найморозостійкішої культури чаю у світі, відновлення плантації волонтерським проєктом «Чайна плантація Жорнина» з 2019 року та функції заказника як об’єкта ПЗФ."
   annotation_en: "The “Shyrokyi” protected tract near Mukachevo: its history, the state of the world’s most winter-hardy tea planting, its revitalization by the volunteer project “Zhornyna Tea Plantation” since 2019, and the tract’s functions as an object of the Nature Reserve Fund of Ukraine."
   about: ["Camellia sinensis", "чай", "заказник «Широкий»", "Закарпаття", "природно-заповідний фонд", "збереження популяції", "Жорнина"]
-  cites: [malyhin-achasov-2024, besehanych-serbin-2010]
+  cites: [malyhin-achasov-2024, krasovskyi-et-al-2026-mukachevo, besehanych-serbin-2010, krasovskyi-et-al-2026-locations]
   zpp: ZPP-DOC-2100
+  uk_text: uk-text/ZPP-DOC-2100-UK.md
+  uk_title: "Поліфункціональність заповідного урочища «Широкий» (Закарпаття) у контексті збереження унікальної популяції Camellia sinensis (L.) Kuntze"
+  researchgate:
+    - url: "https://www.researchgate.net/publication/418408650_MULTIFUNCTIONALITY_OF_THE_SHYROKYI_LOCAL_PROTECTED_TRACT_TRANSCARPATHIA_IN_THE_CONTEXT_OF_CONSERVING_THE_UNIQUE_CAMELLIA_SINENSIS_L_KUNTZE_POPULATION"
+      label: "англійська версія"
+      label_en: "English version"
+      checked: 2026-12-20
+    - url: "https://www.researchgate.net/publication/417179589_POLIFUNKCIONALNIST_ZAPOVIDNOGO_UROCISA_SIROKIJ_ZAKARPATTA_U_KONTEKSTI_ZBEREZENNA_UNIKALNOI_POPULACII_CAMELLIA_SINENSIS_L_KUNTZE"
+      label: "український текст"
+      label_en: "Ukrainian text"
+      checked: 2026-12-20
   holding: "Електронне видання збірника (PDF) Навчально-наукового інституту екології, зеленої енергетики та сталого розвитку ХНУ імені В. Н. Каразіна. ISBN 978-966-285-679-8."
   files:
     - name: "Стаття зі збірника (PDF)"
@@ -224,12 +244,62 @@
       details: "PDF/A · 7 с. (титул, титульний аркуш і вихідні дані збірника, с. 87–90) · 402 КБ"
       file: "ZPP-DOC-2100_Malyhin-Achasov-Adamenko-2026_Multifunctionality-of-Shyrokyi-tract.pdf"
       sha256: "8a62a55ee361b090cfce08a90381d3454bfdcc2d3c93b220b34cbf5a66576074"
+    - name: "Авторський український текст, для ознайомлення (PDF)"
+      id: ZPP-DOC-2100-UK
+      details: "PDF/A · 5 с. (сторінка-примітка, с. 1–4 авторського тексту) · 315 КБ · джерело для цитування — англомовна публікація"
+      file: "ZPP-DOC-2100-UK_Malyhin-Achasov-Adamenko-2026_Polifunktsionalnist-urochyshcha-Shyrokyi_avtorskyi-tekst.pdf"
+      sha256: "c7a367fba64e4b425fb0364f3367cbf185e66d9f34fac552804aacde92c2c52c"
   digitized_by: "Максим Малигін, Zhornyna Plantation Project, 2026"
   copy_notes:
     - "Сторінки 87–90 взято з електронного збірника (PDF, створений у Google Docs) без змін: текст оригінальний, не розпізнаний. Додано титульний аркуш збірника й сторінку з його вихідними даними."
     - "Для відповідності PDF/A у файл вбудовано шрифти, кольори переведено в RGB; верстку й текст не змінено."
     - "Розміщено за згодою всіх трьох авторів."
-  note: "Перша стаття англомовної серії ZPP-DOC-2100+. Посилається також на неоцифровані праці: Красовський та ін. 2026 (Полтава, с. 130–136 і 209–212, DOI 10.5281/zenodo.20266140)."
+    - "Авторський український текст (ZPP-DOC-2100-UK) — файл авторів (PDF із Word, 30.10.2026), ідентичний за змістом англомовній статті; подається лише для ознайомлення. Виправлено дві технічні помилки (пропущена крапка в ініціалах, задвоєна адреса в джерелі 7), вбудовано шрифти (PDF/A), додано сторінку-примітку з QR-кодом."
+  note: "Перша стаття англомовної серії ZPP-DOC-2100+. Український препринт на ResearchGate (30.10.2026, DOI 10.13140/RG.2.2.27440.72965, CC BY 4.0) — той самий авторський текст; за рішенням 20.12.2026 як джерело не подається."
+
+- key: krasovskyi-et-al-2026-locations
+  year: 2026
+  lang: uk
+  authors: ["Красовський, В. В.", "Малигін, М. С.", "Федько, Р. М.", "Черняк, Т. В."]
+  title: "Основні аспекти формування локацій Camellia sinensis (L.) Kuntze для збереження виду в Україні"
+  container: "Агроландшафти: інноваційні підходи у землеустрої та садово-парковому господарстві"
+  pages: "209–212"
+  doi: "10.5281/zenodo.20266140"
+  citation: "Красовський В. В., Малигін М. С., Федько Р. М., Черняк Т. В. Основні аспекти формування локацій <i>Camellia sinensis</i> (L.) Kuntze для збереження виду в Україні. Агроландшафти: інноваційні підходи у землеустрої та садово-парковому господарстві : зб. ст. ІІІ Всеукр. наук.-практ. конф. (м. Полтава, 22 квіт. 2026 р.). Полтава : ПДАУ, 2026. С. 209–212. DOI: 10.5281/zenodo.20266140."
+  annotation: "Обґрунтування створення нових локацій <i>Camellia sinensis</i> в Україні (ботанічні сади, дендропарки, дослідні станції, зокрема в лісостеповій зоні) для збереження ex situ генофонду плантації під Мукачевом. Описано вкорінення живців і висів насіння в Хорольському ботанічному саду, поширення рослин волонтерами проєкту «Чайна плантація Жорнина» та експериментальний улун «Червений Шаркань»®."
+  cites: [malyhin-achasov-2024, malyhin-2024-thesis]
+  researchgate:
+    - url: "https://www.researchgate.net/publication/405161584_Osnovni_aspekti_formuvanna_lokacij_Samellia_sinensis_L_Kuntze_dla_zberezenna_vidu_v_Ukraini"
+      checked: 2026-12-20
+  note: "DOI Zenodo — на весь збірник (CC BY 4.0, PDF 12,6 МБ), стаття на с. 209–212; звірено 20.12.2026. Анотацію складено за текстом статті й погоджено з Максимом 20.12.2026. Опис — за списком літератури ZPP-DOC-2100."
+
+- key: krasovskyi-et-al-2026-mukachevo
+  year: 2026
+  lang: uk
+  authors: ["Красовський, В. В.", "Малигін, М. С.", "Черняк, Т. В.", "Дяченко-Богун, М. М.", "Федько, Р. М."]
+  title: "Чайна плантація під Мукачево – історія створення, сучасний стан та перспективи використання в інтродукційному процесі"
+  container: "Біорізноманіття: теорія, практика та методичні аспекти вивчення у закладах освіти"
+  pages: "130–136"
+  citation: "Красовський В. В., Малигін М. С., Черняк Т. В., Дяченко-Богун М. М., Федько Р. М. Чайна плантація під Мукачево – історія створення, сучасний стан та перспективи використання в інтродукційному процесі. Біорізноманіття: теорія, практика та методичні аспекти вивчення у закладах освіти : матеріали всеукр. наук.-практ. конф. (м. Полтава, 22 квіт. 2026 р.). Полтава : ПНПУ імені В. Г. Короленка, 2026. С. 130–136."
+  annotation: "Історія дослідних посадок чаю під Мукачевом (1949), закриття робіт 1959 року, відновлення волонтерами єдиної збереженої ділянки (близько 400 кущів) і значення плантації для інтродукції субтропічних культур та створення колекцій ex situ."
+  researchgate:
+    - url: "https://www.researchgate.net/publication/414047348_Cajna_plantacia_pid_Mukacevo_-_istoria_stvorenna_sucasnij_stan_ta_perspektivi_vikoristanna_v_introdukcijnomu_procesi"
+      checked: 2026-12-20
+  note: "Опис — за списком літератури ZPP-DOC-2100. Онлайн-копії збірника не знайдено (20.12.2026). Анотація — за анотацією на ResearchGate."
+
+- key: malyhin-2024-thesis
+  year: 2024
+  lang: uk
+  authors: ["Малигін, М. С."]
+  title: "Досвід вирощування чаю (Camellia sinensis) в Україні: екологічний аспект"
+  citation: "Малигін М. С. Досвід вирощування чаю (<i>Camellia sinensis</i>) в Україні: екологічний аспект : кваліфікаційна робота магістра : спец. 101 «Екологія» / наук. кер. А. Б. Ачасов ; Харків. нац. ун-т імені В. Н. Каразіна. Харків, 2024. 48 с."
+  annotation: "Перше дослідження мінерального складу українського чаю: елементний профіль як ознака географічного походження, оцінка неканцерогенного ризику для споживачів і селективне поглинання елементів рослинами популяції Жорнини."
+  links:
+    - label: "Повний текст у репозиторії ХНУ імені В. Н. Каразіна (eKhNUir)"
+      label_en: "Full text in the V. N. Karazin Kharkiv National University repository (eKhNUir)"
+      url: "https://ekhnuir.karazin.ua/handle/123456789/23985"
+      checked: 2026-12-20
+  note: "Розділ 1.5 «Нормування забруднюючих речовин у чаю та тизанах» (с. 16) окремим записом не подаємо (рішення Максима 20.12.2026). На ResearchGate повного тексту немає; посилання на RG за словами Максима не даємо."
 
 - key: malyhin-achasov-2024
   year: 2024
@@ -251,6 +321,10 @@
   links:
     - label: "Збірник на сайті ННІ екології ХНУ"
       url: "https://ecology.karazin.ua/tezi-xxvi_mezhd-konf-2024"
+      checked: 2026-12-20
+  researchgate:
+    - url: "https://www.researchgate.net/publication/396775982_Ocinka_potencijno_toksicnih_ta_esencialnih_elementiv_v_ukrainskomu_cau_Assessment_of_Potentially_Toxic_and_Essential_Elements_in_Ukrainian_Tea_Camellia_sinensis"
+      checked: 2026-12-20
   holding: "Електронне видання збірника (PDF) Навчально-наукового інституту екології ХНУ імені В. Н. Каразіна. Збірник оприлюднено на сайті інституту (ecology.karazin.ua)."
   files:
     - name: "Тези зі збірника (PDF)"
@@ -308,4 +382,5 @@
   links:
     - label: "Повний текст у репозиторії УжНУ (PDF)"
       url: "https://dspace.uzhnu.edu.ua/jspui/handle/lib/32916"
+      checked: 2026-12-20
   note: "Дані звірено з записом репозиторію УжНУ 19.12.2026 (Вип. 11, рез. англ., 10 назв літератури). Анотація — чернетка за англ. резюме."

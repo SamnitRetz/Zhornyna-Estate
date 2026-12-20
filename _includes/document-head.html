@@ -53,5 +53,11 @@
       ],
       "publisher": {"@type": "Organization", "name": "Zhornyna Plantation Project", "url": "https://zhornyna.estate/"},
       "contributor": {"@type": "Person", "name": "Максим Малигін", "roleName": "оцифрування та підготовка"}
+{%- if w.researchgate %},
+      "sameAs": [{% for r in w.researchgate %}{{ r.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+{%- endif %}
+{%- if w.uk_text %},
+      "workTranslation": {"@type": "CreativeWork", "inLanguage": "uk", "name": {{ w.uk_title | jsonify }}, "url": {{ base | append: "#uk" | jsonify }}, "description": "Авторський український текст, для ознайомлення; джерело для цитування — англомовна публікація"}
+{%- endif %}
     }
     </script>

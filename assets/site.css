@@ -83,3 +83,17 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext .en-author { text-align: right; font-style: italic; text-indent: 0; }
 /* Знаки, яких немає в скані й відновлених за змістом */
 .restored { color: #8d8d8d; }
+
+/* Дата звернення й рядок ResearchGate у бібліографії */
+.accessed { color: #6b6b6b; font-size: 0.8rem; white-space: nowrap; }
+.rg-line { font-size: 0.8rem; color: #555; margin-top: 4px; }
+.rg-line a { color: #2d5a27; }
+
+/* Авторський український текст на сторінці англомовної статті */
+.uk-note { background: #f6efd9; border-left: 3px solid #b8892b; padding: 12px 16px; margin-bottom: 14px; }
+.uk-note p { margin: 0 0 6px; }
+.uk-note p:last-child { margin-bottom: 0; }
+.fulltext h4.uk-title { font-size: 1.05rem; text-align: center; margin: 10px 0 8px; line-height: 1.4; }
+.fulltext p.uk-byline { text-indent: 0; text-align: center; font-style: italic; font-size: 0.92rem; line-height: 1.5; margin-bottom: 14px; }
+.fulltext h4 { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; letter-spacing: 1.2px; text-transform: uppercase; color: #2d5a27; margin: 22px 0 8px; }
+.fulltext h4.uk-title { font-family: Georgia, 'Times New Roman', serif; letter-spacing: 0; text-transform: none; color: inherit; }
