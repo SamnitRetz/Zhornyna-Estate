@@ -9,7 +9,7 @@ body, html { min-height: 100%; font-family: 'Montserrat', sans-serif; color: #22
 @media (orientation: portrait) {
     .bg-overlay { background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.9)), url('/bg-mobile.jpg?v=1'); }
 }
-.container { display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
+.container { position: relative; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
 .top-nav { display: flex; gap: 25px; margin: 20px 0 36px; flex-wrap: wrap; justify-content: center; }
 .top-nav a { text-decoration: none; color: #2d5a27; font-weight: 600; font-size: 1.1rem; letter-spacing: 0.5px; transition: transform 0.3s ease; }
 .top-nav a:hover { color: #1a3616; transform: translateY(-2px); }
@@ -115,3 +115,12 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext p.signature { text-indent: 0; text-align: right; line-height: 1.45; margin-top: 10px; font-size: 0.95rem; }
 .fulltext p.signature strong { letter-spacing: 0.5px; }
 .fulltext p.signature-date { text-indent: 0; font-size: 0.95rem; }
+
+/* Кнопка «Назад» зверху ліворуч; на вужчих екранах — окремим рядком над меню */
+.back-btn { position: absolute; top: 34px; left: 20px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1px solid rgba(45, 90, 39, 0.45); border-radius: 20px; background: rgba(255, 255, 255, 0.8); color: #2d5a27; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: background .2s, color .2s; }
+.back-btn:hover, .back-btn:focus { background: #2d5a27; color: #fff; }
+@media (max-width: 900px) {
+    .back-btn { position: static; align-self: flex-start; margin-top: 4px; }
+    .back-btn + .top-nav { margin-top: 14px; }
+}
+@media print { .back-btn { display: none; } }

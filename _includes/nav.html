@@ -1,3 +1,15 @@
+{%- comment %} Кнопка «Назад» (зверху ліворуч): повертає на попередню сторінку сайту; якщо прийшли ззовні чи за прямим посиланням — на батьківську сторінку. {% endcomment %}
+{%- if page.layout == 'document' %}{% assign w = site.data.works | where: "key", page.key | first %}{% if w.lang == 'en' %}{% assign back_url = '/en/bibliography/' %}{% else %}{% assign back_url = '/bibliography/' %}{% endif %}
+{%- elsif page.url == '/en/bibliography/' %}{% assign back_url = '/bibliography/' %}
+{%- else %}{% assign back_url = '/' %}{% endif %}
+{%- if page.lang == 'en' %}{% assign back_label = 'Back' %}{% else %}{% assign back_label = 'Назад' %}{% endif %}
+<a href="{{ back_url }}" class="back-btn" id="back-btn" title="{{ back_label }}"><span aria-hidden="true">←</span> {{ back_label }}</a>
+<script>
+document.getElementById('back-btn').addEventListener('click', function (e) {
+  var r = document.referrer;
+  if (r && r.indexOf(location.origin + '/') === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+});
+</script>
 <nav class="top-nav">
     <a href="/">Головна</a>
     <a href="/bibliography/"{% if page.nav == 'bibliography' %} aria-current="page"{% endif %}>Бібліографія</a>
