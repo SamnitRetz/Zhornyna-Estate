@@ -4,7 +4,10 @@ title: "Бібліографія: чай в Україні"
 nav: bibliography
 description: "Бібліографія праць про чай в Україні (найновіші вгорі): оцифровані статті архіву Zhornyna Plantation Project, посилання на онлайн-копії в репозиторіях університетів."
 ---
-{%- assign works = site.data.works | sort: "year" | reverse %}
+{%- comment %} Зворотний хронологічний порядок: роки — від новіших; у межах року — за датою issued (новіші вище), праці без дати — в кінці року. {% endcomment %}
+{%- assign by_year = site.data.works | group_by: "year" | sort: "name" | reverse %}
+{%- assign works = "" | split: "" %}
+{%- for g in by_year %}{% assign in_year = g.items | sort: "issued", "first" | reverse %}{% assign works = works | concat: in_year %}{% endfor %}
 <article>
     <div class="doc-id">Zhornyna Plantation Project</div>
     <h1>Бібліографія</h1>

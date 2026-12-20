@@ -6,7 +6,10 @@ nav: bibliography
 description: "English-language publications on tea growing in Ukraine and the Zhornyna tea plantation (Transcarpathia), newest first: references in APA 7th style, links to digitized copies in the Zhornyna Plantation Project archive."
 ---
 {%- comment -%} Лише праці англійською (lang: en), опис citation_en за APA 7, найновіші вгорі. {%- endcomment -%}
-{%- assign works = site.data.works | where: "lang", "en" | sort: "year" | reverse %}
+{%- comment %} Зворотний хронологічний порядок: роки — від новіших; у межах року — за датою issued (новіші вище), праці без дати — в кінці року. {% endcomment %}
+{%- assign by_year = site.data.works | where: "lang", "en" | group_by: "year" | sort: "name" | reverse %}
+{%- assign works = "" | split: "" %}
+{%- for g in by_year %}{% assign in_year = g.items | sort: "issued", "first" | reverse %}{% assign works = works | concat: in_year %}{% endfor %}
 <article>
     <div class="doc-id">Zhornyna Plantation Project</div>
     <h1>Bibliography</h1>
