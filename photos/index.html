@@ -7,7 +7,7 @@ description: "Фотографії чайної плантації Жорнин�
 <article class="wide">
     <div class="doc-id">Zhornyna Plantation Project</div>
     <h1>Фото</h1>
-    <p class="lead">Світлини з праць архіву, від найдавніших до сучасних. Під кожною — посилання на джерело.</p>
+    <p class="lead">Світлини з праць архіву та інших джерел, від найдавніших до сучасних. Під кожною — посилання на джерело.</p>
 
     <ul class="photos" id="photos">
     {%- for p in site.data.photos %}
@@ -21,7 +21,7 @@ description: "Фотографії чайної плантації Жорнин�
                     <img src="{{ image }}" alt="{{ p.caption | strip_html | escape }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy"{% if p.position %} style="object-position: {{ p.position }}"{% endif %}>
                 </a>
                 <figcaption><strong>{{ p.date }}.</strong> {{ p.caption }}{% if p.note %} {{ p.note }}{% endif %}
-                    <span class="src">Джерело: <a href="{{ page_url }}#fig-{{ p.fig }}">{{ p.source }}, {{ p.locator }}</a> ({{ w.zpp }})</span>
+                    <span class="src">Джерело: {% if p.source_url %}<a href="{{ p.source_url }}" target="_blank" rel="noopener">{{ p.source }}</a>, група <a href="{{ p.group_url }}" target="_blank" rel="noopener">«{{ p.group }}»</a> у Facebook{% else %}<a href="{{ page_url }}#fig-{{ p.fig }}">{{ p.source }}, {{ p.locator }}</a> ({{ w.zpp }}){% endif %}</span>
                 </figcaption>
             </figure>
         </li>

@@ -1,6 +1,7 @@
 # Фоторозділ /photos/: порядок записів тут = порядок на сторінці (від найдавніших).
 # work — ключ праці з works.yml; fig — номер рисунка: файл fig-N.jpg у теці статті й якір #fig-N на її сторінці.
 # image — інший файл замість fig-N.jpg (якісніша копія того самого знімка); bw — його чорно-біла версія для перегляду.
+# Фото не з архіву: замість work, fig і locator — image, source_url і source; group_url і group — спільнота, де його опубліковано.
 # locator — де фото в друкованому джерелі; note — додаткова примітка; position — який край не обрізати в сітці.
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 1
@@ -13,6 +14,15 @@
   locator: "рис. 1"
   width: 1600
   height: 1066
+- image: /photos/lavchany-kopaiut.jpg
+  date: "Рік невідомий"
+  caption: "Лавчани працюють на чайній плантації: копають біля чайних кущів."
+  source: "допис Руслана Росула, 24.11.2026"
+  source_url: "https://www.facebook.com/groups/413275749247267/posts/2272357363339087/"
+  group: "Порядні лавчани"
+  group_url: "https://www.facebook.com/groups/413275749247267/"
+  width: 1600
+  height: 1211
 - work: bubriak-zaitsev-1979
   fig: 1
   date: "Опубліковано 1979"
