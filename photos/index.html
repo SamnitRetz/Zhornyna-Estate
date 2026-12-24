@@ -21,7 +21,7 @@ description: "Фотографії чайної плантації Жорнин�
                     <img src="{{ image }}" alt="{{ p.caption | strip_html | escape }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy"{% if p.position %} style="object-position: {{ p.position }}"{% endif %}>
                 </a>
                 <figcaption><strong>{{ p.date }}.</strong> {{ p.caption }}{% if p.note %} {{ p.note }}{% endif %}
-                    <span class="src">Джерело: {% if p.source_url %}<a href="{{ p.source_url }}" target="_blank" rel="noopener">{{ p.source }}</a>{% if p.group_url %}, група <a href="{{ p.group_url }}" target="_blank" rel="noopener">«{{ p.group }}»</a> у Facebook{% endif %}{% if p.source_more %}. {{ p.source_more }}{% endif %}{% else %}<a href="{{ page_url }}#fig-{{ p.fig }}">{{ p.source }}, {{ p.locator }}</a> ({{ w.zpp }}){% endif %}</span>
+                    <span class="src">Джерело: {% if p.source_url %}<a href="{{ p.source_url }}" target="_blank" rel="noopener">{{ p.source }}</a>{% if p.group_url %}, група <a href="{{ p.group_url }}" target="_blank" rel="noopener">«{{ p.group }}»</a> у Facebook{% endif %}{% else %}<a href="{{ page_url }}#fig-{{ p.fig }}">{{ p.source }}, {{ p.locator }}</a> ({{ w.zpp }}){% endif %}{% if p.source_more %}. {{ p.source_more }}{% endif %}</span>
                 </figcaption>
             </figure>
         </li>
