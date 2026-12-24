@@ -45,17 +45,17 @@ permalink: /archive/ZPP-DOC-0108/
 
 <span class="page-mark" id="p18">[с.&nbsp;18]</span>
 
-<figure class="fig">
+<figure class="fig" id="fig-1">
 <img src="/archive/ZPP-DOC-0108/fig-1.jpg" alt="Цветет чай" width="1036" height="818" loading="lazy">
 <figcaption>Цветет чай</figcaption>
 </figure>
 
-<figure class="fig">
+<figure class="fig" id="fig-2">
 <img src="/archive/ZPP-DOC-0108/fig-2.jpg" alt="Чай на лесной поляне" width="1434" height="825" loading="lazy">
 <figcaption>Чай на лесной поляне</figcaption>
 </figure>
 
-<figure class="fig">
+<figure class="fig" id="fig-3">
 <img src="/archive/ZPP-DOC-0108/fig-3.jpg" alt="Общий вид плантаций чая, сохранившихся на бывшем опорном пункте ВНИИЧиСК" width="1424" height="725" loading="lazy">
 <figcaption>Общий вид плантаций чая, сохранившихся на бывшем опорном пункте ВНИИЧиСК</figcaption>
 </figure>

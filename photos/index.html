@@ -1,0 +1,84 @@
+---
+layout: base
+title: "Фото чайної плантації під Мукачевом"
+nav: photos
+description: "Фотографії чайної плантації Жорнина під Мукачевом від 1950-х років до сьогодні. Під кожною світлиною — посилання на джерело."
+---
+<article class="wide">
+    <div class="doc-id">Zhornyna Plantation Project</div>
+    <h1>Фото</h1>
+    <p class="lead">Світлини з праць архіву, від найдавніших до сучасних. Під кожною — посилання на джерело.</p>
+
+    <ul class="photos" id="photos">
+    {%- for p in site.data.photos %}
+    {%- assign w = site.data.works | where: "key", p.work | first %}
+    {%- capture page_url %}/archive/{{ w.zpp }}/{% endcapture %}
+    {%- capture fig_url %}{{ page_url }}fig-{{ p.fig }}.jpg{% endcapture %}
+    {%- assign image = p.image | default: fig_url %}
+        <li>
+            <figure>
+                <a class="photo" href="{{ image }}"{% if p.bw %} data-bw="{{ p.bw }}"{% endif %}>
+                    <img src="{{ image }}" alt="{{ p.caption | strip_html | escape }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy"{% if p.position %} style="object-position: {{ p.position }}"{% endif %}>
+                </a>
+                <figcaption><strong>{{ p.date }}.</strong> {{ p.caption }}{% if p.note %} {{ p.note }}{% endif %}
+                    <span class="src">Джерело: <a href="{{ page_url }}#fig-{{ p.fig }}">{{ p.source }}, {{ p.locator }}</a> ({{ w.zpp }})</span>
+                </figcaption>
+            </figure>
+        </li>
+    {%- endfor %}
+    </ul>
+
+    <h2 id="rights">Авторські права</h2>
+    <div class="rights-box">
+        <p>Розміщено з некомерційною науково-освітньою метою. Авторські права на світлини належать їхнім авторам або правонаступникам.</p>
+        <p>Якщо ви правовласник або знаєте автора знімка, напишіть нам: <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>. <a href="/copyright/">Докладніше про авторські права</a>.</p>
+    </div>
+</article>
+
+<dialog class="viewer" id="viewer" aria-label="Перегляд фото">
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="viewer-bar">
+        <button type="button" data-step="-1" aria-label="Попереднє фото">←</button>
+        <button type="button" data-bw-toggle hidden>Чорно-біла</button>
+        <button type="button" data-close>Закрити</button>
+        <button type="button" data-step="1" aria-label="Наступне фото">→</button>
+    </div>
+</dialog>
+<script>
+// Перегляд фото повністю. Без JavaScript посилання просто відкриває файл.
+(function () {
+  var dialog = document.getElementById('viewer');
+  var links = Array.prototype.slice.call(document.querySelectorAll('#photos .photo'));
+  if (!dialog.showModal) return;
+  var img = dialog.querySelector('img'), caption = dialog.querySelector('figcaption'), current = 0;
+  var toggle = dialog.querySelector('[data-bw-toggle]');
+  function show(i) {
+    current = (i + links.length) % links.length;
+    var link = links[current];
+    img.src = link.href;
+    toggle.hidden = !link.dataset.bw;
+    toggle.textContent = 'Чорно-біла';
+    img.alt = link.querySelector('img').alt;
+    caption.innerHTML = link.parentNode.querySelector('figcaption').innerHTML;
+  }
+  links.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); show(i); dialog.showModal();
+    });
+  });
+  dialog.addEventListener('click', function (e) {
+    var button = e.target.closest('button');
+    if (button === toggle) {
+      var toBw = toggle.textContent === 'Чорно-біла';
+      img.src = toBw ? links[current].dataset.bw : links[current].href;
+      toggle.textContent = toBw ? 'Кольорова' : 'Чорно-біла';
+    } else if (button && button.dataset.step) show(current + Number(button.dataset.step));
+    else if (button || e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+})();
+</script>

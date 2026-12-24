@@ -22,7 +22,7 @@ permalink: /archive/ZPP-DOC-0107/
 
 <span class="page-mark" id="p132">[с.&nbsp;132]</span>
 
-<figure class="fig">
+<figure class="fig" id="fig-1">
 <img src="/archive/ZPP-DOC-0107/fig-1.jpg" alt="Чайна плантація на Закарпатті, м. Мукачево (50-і роки)." width="800" height="521" loading="lazy">
 <figcaption>Рис. 1. Чайна плантація на Закарпатті, м. Мукачево (50-і роки).</figcaption>
 </figure>
@@ -37,19 +37,19 @@ permalink: /archive/ZPP-DOC-0107/
 
 Наразі на чайній плантації зростає близько 400 рослин *C. sinensis*, кущі завдяки проведеному системному формуванню з року в рік поступово відполюються (рис. 2, рис. 3) та квітують масово з 2024 року (рис. 4) [2, 4].
 
-<figure class="fig">
+<figure class="fig" id="fig-2">
 <img src="/archive/ZPP-DOC-0107/fig-2.jpg" alt="Ряди C. sinensis до початку робіт з відновлення. м. Мукачево, урочище «Широкий», 2016 р." width="390" height="384" loading="lazy">
 <figcaption>Рис. 2. Ряди <i>C. sinensis</i> до початку робіт з відновлення. м. Мукачево, урочище «Широкий», 2016 р.</figcaption>
 </figure>
 
-<figure class="fig">
+<figure class="fig" id="fig-3">
 <img src="/archive/ZPP-DOC-0107/fig-3.jpg" alt="Загальний вигляд відновленої ділянки з рослинами C. sinensis. м. Мукачево, урочище «Широкий», 2023 р." width="637" height="387" loading="lazy">
 <figcaption>Рис. 3. Загальний вигляд відновленої ділянки з рослинами <i>C. sinensis</i>. м. Мукачево, урочище «Широкий», 2023 р.</figcaption>
 </figure>
 
 <span class="page-mark" id="p134">[с.&nbsp;134]</span>
 
-<figure class="fig">
+<figure class="fig" id="fig-4">
 <img src="/archive/ZPP-DOC-0107/fig-4.jpg" alt="Квітування C. sinensis. м. Мукачево, урочище «Широкий», 2024 р." width="800" height="521" loading="lazy">
 <figcaption>Рис. 4. Квітування <i>C. sinensis</i>. м. Мукачево, урочище «Широкий», 2024 р.</figcaption>
 </figure>
