@@ -187,18 +187,18 @@
   annotation: "Підсумки тридцяти років дослідної культури чаю в Закарпатті: історія опорного пункту під Мукачевом від 1949 року, стан плантації на Червоній горі (22 сорти й популяції) та добір 320 зимостійких кущів із восьми тисяч. З трьома фото плантації."
   about: ["чай", "Camellia sinensis", "Закарпаття", "Жорнина", "Червона гора", "Мукачево", "інтродукція", "акліматизація", "зимостійкість", "ВНДІЧіСК"]
   zpp: ZPP-DOC-0108
-  holding: "Друкований примірник журналу «Субтропические культуры», 1979, № 6. Цифрові фото сторінок надав Максим Малигін (24.12.2026)."
+  holding: "Примірник журналу «Субтропические культуры» (1979, № 6) з приватної колекції Максима Малигіна."
   files:
     - name: "Скан статті з текстовим шаром"
       id: ZPP-DOC-0108
       details: "PDF/A · 7 с. (титул + обкладинка + с. 16–20) · 2292 КБ"
       file: "ZPP-DOC-0108_Bubriak-Zaitsev-1979_Opytnoi-kulture-chaia-v-Zakarpatie-30-let.pdf"
-      sha256: "0c2a118a890402ac1e35f22a327b9a931ec7584a9c2fc41db868fc0464e46f25"
+      sha256: "d02f1353fab0ae1fa7fb07b9c94d5a5501ea62b11675383e821da9ae4dda72d0"
     - name: "Набраний текст статті"
       id: ZPP-DOC-0108-T
       details: "PDF/A · 5 с. A4 · 823 КБ"
       file: "ZPP-DOC-0108-T_Bubriak-Zaitsev-1979_Opytnoi-kulture-chaia-v-Zakarpatie-30-let_tekst.pdf"
-      sha256: "2fd4ad0ef4c810a64664a6dc35dba0bc63d655a4ab1a52ab2985383702ad047e"
+      sha256: "55b30d8eef8de319b4c3224354ad3882b45be84ff720b389a4d00a07e7474454"
   uk_translation: uk-text/ZPP-DOC-0108-UK.md
   digitized_by: "Максим Малигін, Zhornyna Plantation Project, 2026"
   copy_notes:
