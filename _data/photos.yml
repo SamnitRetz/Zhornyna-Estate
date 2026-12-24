@@ -1,7 +1,8 @@
 # Фоторозділ /photos/: порядок записів тут = порядок на сторінці (від найдавніших).
 # work — ключ праці з works.yml; fig — номер рисунка: файл fig-N.jpg у теці статті й якір #fig-N на її сторінці.
 # image — інший файл замість fig-N.jpg (якісніша копія того самого знімка); bw — його чорно-біла версія для перегляду.
-# Фото не з архіву: замість work, fig і locator — image, source_url і source; group_url і group — спільнота, де його опубліковано.
+# Фото не з архіву: замість work, fig і locator — image, source_url і source; group_url і group — спільнота, де його опубліковано;
+# source_more — друге джерело (HTML).
 # locator — де фото в друкованому джерелі; note — додаткова примітка; position — який край не обрізати в сітці.
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 1
@@ -23,6 +24,16 @@
   group_url: "https://www.facebook.com/groups/413275749247267/"
   width: 1600
   height: 1211
+- image: /photos/kutskir-zaitsev.jpg
+  date: "Рік невідомий"
+  caption: "Марія Василівна Куцкірь, робітниця чайної плантації з с. Лавки, і С. І. Зайцев, директор ботанічного саду Ужгородського університету."
+  source: "допис Руслана Росула, 03.11.2025"
+  source_url: "https://www.facebook.com/groups/413275749247267/posts/1945485179359642/"
+  group: "Порядні лавчани"
+  group_url: "https://www.facebook.com/groups/413275749247267/"
+  source_more: "Також: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>допис у групі «Жорнина»</a>"
+  width: 1242
+  height: 854
 - work: bubriak-zaitsev-1979
   fig: 1
   date: "Опубліковано 1979"
@@ -47,6 +58,14 @@
   locator: "с. 18"
   width: 1424
   height: 725
+- image: /photos/komendar-petrus-1987.jpg
+  date: "1987"
+  caption: "Професор В. І. Комендар (ліворуч) і к. б. н. Ю. Ю. Петрус на чайній плантації в околиці м. Мукачева."
+  source: "«Василь Іванович Комендар… Спогади до 100-річчя від дня народження», Рахів, 2026, с. 140, фото 32"
+  source_url: "https://kbz.in.ua/wp-content/uploads/2026/11/Komendarsayt.pdf#page=141"
+  source_more: "Там світлину взято з книги В. Г. Рошка «Історія біологічного факультету Ужгородського національного університету», 2004. Також: <a href='https://www.facebook.com/permalink.php?story_fbid=pfbid0WqtcpDpLJGJxHNqwZRcKGpYX7KbJoTUGmaZS4zRAzL3R6ouqHRdaExKwCHsHxtfxl&amp;id=100064861563463' target='_blank' rel='noopener'>допис про книгу</a>"
+  width: 748
+  height: 666
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 2
   date: "2016"
