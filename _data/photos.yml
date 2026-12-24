@@ -6,13 +6,14 @@
 # locator — де фото в друкованому джерелі; note — додаткова примітка; position — який край не обрізати в сітці.
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 1
-  date: "1950-ті"
+  date: "1953"
   caption: "Чайна плантація на Закарпатті, м. Мукачево."
   note: "Кольорова обробка: Аркадій Шиншинов."
   image: /photos/plantatsiia-1950-ti-kolir.jpg
   bw: /photos/plantatsiia-1950-ti-chb.jpg
   source: "Красовський, Малигін та ін., 2026"
   locator: "рис. 1"
+  source_more: "Також: РГАКФД, за публікацією <a href='https://was.media/ru/microformats/chaj-v-ukraine/' target='_blank' rel='noopener'>WAS</a>"
   width: 1600
   height: 1066
 - image: /photos/lavchany-kopaiut.jpg
