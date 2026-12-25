@@ -96,6 +96,7 @@ details.fulltext-box > summary { cursor: pointer; color: #2d5a27; font-weight: 6
 .fulltext table.data caption { caption-side: top; text-align: left; font-weight: 600; padding-bottom: 6px; }
 .fulltext table.data th, .fulltext table.data td { border: 1px solid #b9c2b1; padding: 3px 5px; white-space: nowrap; }
 .fulltext table.data thead th { background: rgba(45, 90, 39, 0.08); white-space: normal; font-weight: 600; }
+.fulltext table.data .nm { white-space: normal; min-width: 150px; }
 .fulltext .table-note { text-indent: 0; font-size: 0.85rem; }
 .fulltext .en-author { text-align: right; font-style: italic; text-indent: 0; }
 /* Знаки, яких немає в скані й відновлених за змістом */
@@ -152,3 +153,4 @@ article.wide { max-width: 1080px; }
 .fulltext p.signature { text-indent: 0; text-align: right; line-height: 1.45; margin-top: 10px; font-size: 0.95rem; }
 .fulltext p.signature strong { letter-spacing: 0.5px; }
 .fulltext p.signature-date { text-indent: 0; font-size: 0.95rem; }
+.title-uk { font-size: 1.15rem; font-style: italic; color: #555; margin: -6px 0 8px; }
