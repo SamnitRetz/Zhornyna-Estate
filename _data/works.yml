@@ -524,9 +524,9 @@
   udc: "502.4(477.87):581.522.4:633.72"
   citation: "Malyhin M. S., Achasov A. B., Adamenko M. A. Multifunctionality of the \"Shyrokyi\" local protected tract (Transcarpathia) in the context of conserving the unique Camellia sinensis (L.) Kuntze population. Охорона довкілля : зб. наук. статей XXII Всеукр. наук. Таліївських читань. Харків : ХНУ імені В. Н. Каразіна, 2026. С. 87–90."
   citation_en: "Malyhin, M. S., Achasov, A. B., &amp; Adamenko, M. A. (2026). Multifunctionality of the “Shyrokyi” local protected tract (Transcarpathia) in the context of conserving the unique <i>Camellia sinensis</i> (L.) Kuntze population. In <i>Okhorona dovkillia [Environmental protection]: Proceedings of the 22nd All-Ukrainian Scientific Taliiv Readings</i> (pp. 87–90). V. N. Karazin Kharkiv National University."
-  annotation: "Заказник «Широкий» біля Мукачева: історія створення, стан чайних насаджень як найморозостійкішої культури чаю у світі, відновлення плантації волонтерським проєктом «Чайна плантація Жорнина» з 2019 року та функції заказника як об’єкта ПЗФ."
+  annotation: "Заповідне урочище «Широкий» біля Мукачева: історія створення, стан чайних насаджень як найморозостійкішої культури чаю у світі, відновлення плантації волонтерським проєктом «Чайна плантація Жорнина» з 2019 року та функції урочища як об’єкта ПЗФ."
   annotation_en: "The “Shyrokyi” protected tract near Mukachevo: its history, the state of the world’s most winter-hardy tea planting, its revitalization by the volunteer project “Zhornyna Tea Plantation” since 2019, and the tract’s functions as an object of the Nature Reserve Fund of Ukraine."
-  about: ["Camellia sinensis", "чай", "заказник «Широкий»", "Закарпаття", "природно-заповідний фонд", "збереження популяції", "Жорнина"]
+  about: ["Camellia sinensis", "чай", "заповідне урочище «Широкий»", "Закарпаття", "природно-заповідний фонд", "збереження популяції", "Жорнина"]
   cites: [malyhin-achasov-2024, krasovskyi-et-al-2026-mukachevo, besehanych-serbin-2010, krasovskyi-et-al-2026-locations]
   zpp: ZPP-DOC-2100
   uk_text: uk-text/ZPP-DOC-2100-UK.md
@@ -546,16 +546,17 @@
       id: ZPP-DOC-2100
       details: "PDF/A · 7 с. (титул, титульний аркуш і вихідні дані збірника, с. 87–90) · 402 КБ"
       file: "ZPP-DOC-2100_Malyhin-Achasov-Adamenko-2026_Multifunctionality-of-Shyrokyi-tract.pdf"
-      sha256: "8a62a55ee361b090cfce08a90381d3454bfdcc2d3c93b220b34cbf5a66576074"
+      sha256: "2e9c94e6074dba4ade7438321a31f1be405de607039997e40187f8a70ffd07c1"
     - name: "Авторський український текст, для ознайомлення (PDF)"
       id: ZPP-DOC-2100-UK
       details: "PDF/A · 5 с. (сторінка-примітка, с. 1–4 авторського тексту) · 315 КБ · джерело для цитування — англомовна публікація"
       file: "ZPP-DOC-2100-UK_Malyhin-Achasov-Adamenko-2026_Polifunktsionalnist-urochyshcha-Shyrokyi_avtorskyi-tekst.pdf"
-      sha256: "c7a367fba64e4b425fb0364f3367cbf185e66d9f34fac552804aacde92c2c52c"
+      sha256: "8eac6469aeb2bee6ea0e6825e75fb7fad1d409598c63288f5c5b32073b061e26"
   digitized_by: "Максим Малигін, Zhornyna Plantation Project, 2026"
   copy_notes:
     - "Сторінки 87–90 взято з електронного збірника (PDF, створений у Google Docs) без змін: текст оригінальний, не розпізнаний. Додано титульний аркуш збірника й сторінку з його вихідними даними."
     - "Для відповідності PDF/A у файл вбудовано шрифти, кольори переведено в RGB; верстку й текст не змінено."
+    - "У друкованій українській анотації та ключових словах «Широкий» помилково названо заказником; на сторінці виправлено на «заповідне урочище», у PDF збережено як надруковано."
     - "Розміщено за згодою всіх трьох авторів."
     - "Авторський український текст (ZPP-DOC-2100-UK) — файл авторів (PDF із Word, 30.10.2026), ідентичний за змістом англомовній статті; подається лише для ознайомлення. Виправлено дві технічні помилки (пропущена крапка в ініціалах, задвоєна адреса в джерелі 7), вбудовано шрифти (PDF/A), додано сторінку-примітку з QR-кодом."
   note: "Перша стаття англомовної серії ZPP-DOC-2100+. Український препринт на ResearchGate (30.10.2026, DOI 10.13140/RG.2.2.27440.72965, CC BY 4.0) — той самий авторський текст; за рішенням 20.12.2026 як джерело не подається."
