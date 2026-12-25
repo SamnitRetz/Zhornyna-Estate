@@ -4,6 +4,54 @@
 # Фото не з архіву: замість work, fig і locator — image, source_url і source; group_url і group — спільнота, де його опубліковано;
 # source_more — друге джерело (HTML).
 # locator — де фото в друкованому джерелі; note — додаткова примітка; position — який край не обрізати в сітці.
+- work: chkhaidze-gvasalia-1951
+  fig: 1
+  date: "Опубліковано 1951"
+  caption: "Молода чайна плантація колгоспу ім. Куйбишева, Мукачівський округ. Голова колгоспу Ф. В. Сімочко та агроном С. Ф. Лихо[?]ва рахують і вимірюють чайні сходи."
+  source: "Чхаїдзе, Гвасалія, 1951"
+  locator: "фото 1"
+  width: 856
+  height: 545
+- work: chkhaidze-gvasalia-1951
+  fig: 2
+  date: "Опубліковано 1951"
+  caption: "Однорічна чайна плантація на географічній ділянці опорного пункту ВНДІ чаю та субтропічних культур. Колгосп ім. Чапаєва, Іршавський округ."
+  source: "Чхаїдзе, Гвасалія, 1951"
+  locator: "фото 2"
+  width: 850
+  height: 560
+- work: gvasalia-1951
+  fig: 1
+  date: "Опубліковано 1951"
+  caption: "Однорічні чайні сіянці, притінені гілками."
+  source: "Гвасалія, 1951"
+  locator: "фото 1"
+  width: 391
+  height: 574
+- work: gvasalia-1951
+  fig: 2
+  date: "Опубліковано 1951"
+  caption: "Чайні сходи: ліворуч без притінення, посередині притінені кущовою квасолею, праворуч притінені зеленими гілками."
+  source: "Гвасалія, 1951"
+  locator: "фото 2"
+  width: 436
+  height: 384
+- work: gvasalia-1951
+  fig: 3
+  date: "Опубліковано 1951"
+  caption: "Чайні сходи без притінення, обпалені сонцем."
+  source: "Гвасалія, 1951"
+  locator: "фото 3"
+  width: 447
+  height: 362
+- work: gvasalia-1951
+  fig: 4
+  date: "Опубліковано 1951"
+  caption: "Дворічні чайні кущі: однорядний посів (ліворуч) і гніздовий (праворуч)."
+  source: "Гвасалія, 1951"
+  locator: "фото 4"
+  width: 452
+  height: 640
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 1
   date: "1953"
@@ -36,6 +84,30 @@
   source_more: "Автор допису: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Руслан Росул</a>. Також: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>допис у групі «Жорнина»</a>"
   width: 1242
   height: 854
+- work: chkhaidze-1959
+  fig: 1
+  date: "Опубліковано 1959"
+  caption: "Мульчування міжрядь чайної плантації. Мукачево."
+  source: "Чхаїдзе, Коваленко, Гвасалія, 1959"
+  locator: "фото 1"
+  width: 416
+  height: 289
+- work: chkhaidze-1959
+  fig: 2
+  date: "Опубліковано 1959"
+  caption: "Чайна плантація без мульчування (контроль). Мукачево."
+  source: "Чхаїдзе, Коваленко, Гвасалія, 1959"
+  locator: "фото 2"
+  width: 423
+  height: 288
+- work: chkhaidze-1959
+  fig: 3
+  date: "Опубліковано 1959"
+  caption: "Чайна плантація в Мукачеві на опорному пункті ВНДІЧіСК. Чотирирядна сівба, низькокронна культура."
+  source: "Чхаїдзе, Коваленко, Гвасалія, 1959"
+  locator: "фото 3"
+  width: 417
+  height: 242
 - work: bubriak-zaitsev-1979
   fig: 1
   date: "Опубліковано 1979"
