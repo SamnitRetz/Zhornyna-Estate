@@ -56,10 +56,10 @@ permalink: /archive/ZPP-DOC-0113/
 <tr><th>Место разреза</th><th>Глубина в см</th><th>pH водной суспензии</th><th>Обменная кислотность</th><th>Гумус в %%</th></tr>
 </thead>
 <tbody>
-<tr><th rowspan="4">Мукачевский р-н, опытный участок чая (Жорнина)</th><td>4—15</td><td>4,8</td><td>3,9</td><td>5,60</td></tr>
-<tr><th>20—40</th><td>5,2</td><td>3,4</td><td>1,71</td></tr>
-<tr><th>50—60</th><td>5,5</td><td>2,4</td><td>0,72</td></tr>
-<tr><th>82—92</th><td>5,5</td><td>4,8</td><td>0,86</td></tr>
+<tr><th class="nm" rowspan="4">Мукачевский р-н, опытный участок чая (Жорнина)</th><td>4—15</td><td>4,8</td><td>3,9</td><td>5,60</td></tr>
+<tr><td>20—40</td><td>5,2</td><td>3,4</td><td>1,71</td></tr>
+<tr><td>50—60</td><td>5,5</td><td>2,4</td><td>0,72</td></tr>
+<tr><td>82—92</td><td>5,5</td><td>4,8</td><td>0,86</td></tr>
 </tbody>
 </table>
 </div>
@@ -181,7 +181,7 @@ permalink: /archive/ZPP-DOC-0113/
 <tr><th>кг/га</th><th>%</th><th>кг/га</th><th>%</th><th>кг/га</th><th>%</th><th>кг/га</th><th>кг/га</th><th>кг/га</th><th>кг/га</th></tr>
 </thead>
 <tbody>
-<tr><th>Без мульчирования (контроль)</th><td>700</td><td>100</td><td>778</td><td>100</td><td>1937</td><td>100</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th class="nm">Без мульчирования (контроль)</th><td>700</td><td>100</td><td>778</td><td>100</td><td>1937</td><td>100</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><th>Мульчирование</th><td>1050</td><td>150</td><td>1088</td><td>13[?]6</td><td>2078</td><td>107,3</td><td>1361</td><td>1856</td><td>720</td><td>1879</td><td>1433</td></tr>
 </tbody>
 </table>
@@ -334,7 +334,7 @@ permalink: /archive/ZPP-DOC-0113/
 </thead>
 <tbody>
 <tr><th>Грузинская популяция</th><td>390</td><td>72,8</td></tr>
-<tr><th>Живых кустов погибших кустов</th><td>146</td><td>27,2</td></tr>
+<tr><th class="nm">Живых кустов погибших кустов</th><td>146</td><td>27,2</td></tr>
 <tr><th>Кимынь Живых кустов</th><td>532</td><td>98,2</td></tr>
 <tr><th>погибших кустов</th><td>10</td><td>1,8</td></tr>
 </tbody>
@@ -482,13 +482,13 @@ permalink: /archive/ZPP-DOC-0113/
 <tr><th>Селекционные сорта</th><th>Высота куста в см</th><th>Ширина куста в см</th><th>Величина куста в м²</th><th>Длина листа в мм</th><th>Ширина листа в мм</th><th>Величина листа в см²</th></tr>
 </thead>
 <tbody>
-<tr><th>Грузинская популяция (контроль)</th><td>27</td><td>20</td><td>0,054</td><td>71</td><td>25</td><td>17</td></tr>
-<tr><th>Крупнолистный китайский № 6</th><td>31</td><td>25</td><td>0,077</td><td>78</td><td>35</td><td>27</td></tr>
+<tr><th class="nm">Грузинская популяция (контроль)</th><td>27</td><td>20</td><td>0,054</td><td>71</td><td>25</td><td>17</td></tr>
+<tr><th class="nm">Крупнолистный китайский № 6</th><td>31</td><td>25</td><td>0,077</td><td>78</td><td>35</td><td>27</td></tr>
 <tr><th>Зимостойкий № 7</th><td>30</td><td>23</td><td>0,077</td><td>75</td><td>35</td><td>26</td></tr>
 <tr><th>Северный № 8</th><td>29</td><td>24</td><td>0,069</td><td>74</td><td>36</td><td>26</td></tr>
 <tr><th>Кимынь селекционный № 10</th><td>33</td><td>25</td><td>0,082</td><td>88</td><td>37</td><td>32</td></tr>
 <tr><th>Зугдидский крупнолистный</th><td>33</td><td>26</td><td>0,085</td><td>81</td><td>34</td><td>27</td></tr>
-<tr><th>Зугдидский зимостойкий № 12</th><td>31</td><td>24</td><td>0,074</td><td>78</td><td>36</td><td>28</td></tr>
+<tr><th class="nm">Зугдидский зимостойкий № 12</th><td>31</td><td>24</td><td>0,074</td><td>78</td><td>36</td><td>28</td></tr>
 </tbody>
 </table>
 </div>
