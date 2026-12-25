@@ -135,3 +135,20 @@ article.wide { max-width: 1080px; }
 .fulltext p.signature { text-indent: 0; text-align: right; line-height: 1.45; margin-top: 10px; font-size: 0.95rem; }
 .fulltext p.signature strong { letter-spacing: 0.5px; }
 .fulltext p.signature-date { text-indent: 0; font-size: 0.95rem; }
+
+/* Персоналії /bibliography/people/ і перемикач «Праці / Персоналії» */
+.biblio-tabs { display: flex; gap: 8px; margin: 14px 0 18px; }
+.biblio-tabs a { color: #2d5a27; font-weight: 600; text-decoration: none; padding: 8px 16px; border: 1px solid #2d5a27; border-radius: 6px; }
+.biblio-tabs a[aria-current="page"] { background: #2d5a27; color: #fff; }
+.people, .people-refs { list-style: none; padding: 0; }
+.people > li { padding: 14px 0; border-bottom: 1px solid rgba(45, 90, 39, 0.18); }
+.people > li:target { background: rgba(45, 90, 39, 0.08); }
+.people h2 { display: inline; margin: 0; font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.people .also { font-size: 0.85rem; color: #555; }
+.people .fb { margin-left: 6px; font-size: 0.85rem; }
+.people p { margin-top: 4px; font-size: 0.95rem; }
+.people .src, .people-refs .src { font-size: 0.8rem; color: #555; }
+.person-works { margin-top: 6px; font-size: 0.85rem; color: #444; }
+.person-works ul { padding-left: 1.2em; }
+.person-works li { line-height: 1.5; }
+.people-refs li { padding: 5px 0; font-size: 0.88rem; line-height: 1.5; }

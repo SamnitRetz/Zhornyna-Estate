@@ -1,0 +1,53 @@
+---
+layout: base
+title: "Персоналії: люди в історії чаю в Україні"
+nav: bibliography
+description: "Перелік людей, згаданих у документах архіву Zhornyna Plantation Project про чай на Закарпатті: дослідники, чаєводи, автори праць. Коротка характеристика кожного — з самих документів."
+---
+{%- comment %} Дані — _data/people.yml; праці кожного автора підбираються з works.yml за полем authors. {% endcomment %}
+{%- assign zpps = site.data.works | map: "zpp" | compact %}
+{%- assign by_year = site.data.works | sort: "year" %}
+<article>
+    <div class="doc-id">Zhornyna Plantation Project</div>
+    <h1>Персоналії</h1>
+    {% include biblio-tabs.html %}
+    <p class="lead">Люди, яких згадано в документах архіву, у бібліографії та під світлинами. Характеристики взято з самих цих документів; у дужках — звідки саме. Посади й ступені — на час документа.</p>
+
+    <ul class="people">
+    {%- for p in site.data.people %}
+    {%- unless p.refs %}
+    {%- capture facts %}{% include person-facts.html p=p zpps=zpps %}{% endcapture %}
+    {%- assign facts = facts | strip %}
+    {%- capture works %}{% for w in by_year %}{% assign mine = false %}{% for a in p.author_as %}{% if w.authors contains a %}{% assign mine = true %}{% endif %}{% endfor %}{% if mine %}<li><a href="{% include work-link.html w=w %}"{% if w.lang != 'uk' %} lang="{{ w.lang }}"{% endif %}>{{ w.title }}</a> ({{ w.year }})</li>{% endif %}{% endfor %}{% endcapture %}
+    {%- if facts != "" or works != "" %}
+        <li id="{{ p.id }}">
+            <h2>{{ p.name }}</h2>
+            {%- if p.also %} <span class="also">({{ p.also }})</span>{% endif %}
+            {%- if p.facebook %} <a class="fb" href="{{ p.facebook }}" target="_blank" rel="noopener">Facebook</a>{% endif %}
+            {%- if facts != "" %}
+            <p>{{ facts }}</p>
+            {%- endif %}
+            {%- if works != "" %}
+            <div class="person-works">Праці в бібліографії:<ul>{{ works }}</ul></div>
+            {%- endif %}
+        </li>
+    {%- endif %}
+    {%- endunless %}
+    {%- endfor %}
+    </ul>
+
+    <h2 id="refs">Названі лише в списках літератури</h2>
+    <ul class="people-refs">
+    {%- for p in site.data.people %}
+    {%- if p.refs %}
+    {%- capture facts %}{% include person-facts.html p=p zpps=zpps %}{% endcapture %}
+    {%- assign facts = facts | strip %}
+    {%- if facts != "" %}
+        <li><strong>{{ p.name }}</strong> {{ facts }}</li>
+    {%- endif %}
+    {%- endif %}
+    {%- endfor %}
+    </ul>
+
+    <p class="rights">Перелік укладено за документами архіву. Доповнення й уточнення: <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>.</p>
+</article>
