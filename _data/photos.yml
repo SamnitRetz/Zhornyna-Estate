@@ -8,7 +8,7 @@
   fig: 1
   date: "1953"
   caption: "Чайна плантація на Закарпатті, м. Мукачево."
-  note: "Кольорова обробка: Аркадій Шиншинов."
+  note: "Кольорова обробка: <a href='https://www.facebook.com/arkadiy.shynshynov' target='_blank' rel='noopener'>Аркадій Шиншинов</a>."
   image: /photos/plantatsiia-1950-ti-kolir.jpg
   bw: /photos/plantatsiia-1950-ti-chb.jpg
   source: "Красовський, Малигін та ін., 2026"
@@ -23,6 +23,7 @@
   source_url: "https://www.facebook.com/groups/413275749247267/posts/2272357363339087/"
   group: "Порядні лавчани"
   group_url: "https://www.facebook.com/groups/413275749247267/"
+  source_more: "Автор допису: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Руслан Росул</a>"
   width: 1600
   height: 1211
 - image: /photos/kutskir-zaitsev.jpg
@@ -32,7 +33,7 @@
   source_url: "https://www.facebook.com/groups/413275749247267/posts/1945485179359642/"
   group: "Порядні лавчани"
   group_url: "https://www.facebook.com/groups/413275749247267/"
-  source_more: "Також: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>допис у групі «Жорнина»</a>"
+  source_more: "Автор допису: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Руслан Росул</a>. Також: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>допис у групі «Жорнина»</a>"
   width: 1242
   height: 854
 - work: bubriak-zaitsev-1979

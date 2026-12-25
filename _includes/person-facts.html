@@ -1,0 +1,13 @@
+{%- comment -%}
+Характеристика людини з people.yml. Факт показуємо, лише якщо його документ уже є в архіві (works.yml).
+{%- endcomment -%}
+{%- for f in include.p.facts -%}
+  {%- capture src -%}
+    {%- for d in f.docs %}{% if include.zpps contains d %}<a href="/archive/{{ d }}/">{{ d }}</a>|{% endif %}{% endfor -%}
+    {%- for k in f.bib %}{% assign b = site.data.works | where: "key", k | first %}{% if b %}<a href="/bibliography/#{{ k }}">бібліографія, {{ b.year }}</a>|{% endif %}{% endfor -%}
+    {%- if f.photo %}<a href="/photos/">Фото</a>|{% endif -%}
+    {%- if f.page %}<a href="{{ f.page }}">{{ f.label }}</a>|{% endif -%}
+  {%- endcapture -%}
+  {%- assign srcs = src | strip | split: "|" -%}
+  {%- if srcs.size > 0 %} {{ f.text }} <span class="src">[{{ srcs | join: ", " }}]</span>{% endif -%}
+{%- endfor -%}
