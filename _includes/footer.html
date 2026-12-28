@@ -1,5 +1,6 @@
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
 <footer class="site-footer">
-    <a href="/copyright/">Авторські права</a>
+    <a href="{{ t.copyright_url }}">{{ t.copyright }}</a>
     <span>·</span>
     <a href="mailto:m.malyhin@pacet.org.ua">m.malyhin@pacet.org.ua</a>
     <span>·</span>

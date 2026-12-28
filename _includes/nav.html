@@ -1,6 +1,11 @@
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
 <nav class="top-nav">
-    <a href="/">Головна</a>
-    <a href="/bibliography/"{% if page.nav == 'bibliography' %} aria-current="page"{% endif %}>Бібліографія</a>
-    <a href="/photos/"{% if page.nav == 'photos' %} aria-current="page"{% endif %}>Фото</a>
-    <a href="/standards.html">Нормування у чаї та тізанах</a>
+    <a href="{{ t.home_url }}">{{ t.home }}</a>
+    {%- if t.bibliography %}
+    <a href="/bibliography/"{% if page.nav == 'bibliography' %} aria-current="page"{% endif %}>{{ t.bibliography }}</a>
+    {%- endif %}
+    <a href="{{ t.photos_url }}"{% if page.nav == 'photos' %} aria-current="page"{% endif %}>{{ t.photos }}</a>
+    {%- if t.standards %}
+    <a href="/standards.html">{{ t.standards }}</a>
+    {%- endif %}
 </nav>

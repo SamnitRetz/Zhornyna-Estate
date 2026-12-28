@@ -1,0 +1,22 @@
+{%- comment -%} Світлини з _data/photos.yml для /photos/ і /en/photos/. {%- endcomment -%}
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
+    <ul class="photos" id="photos">
+    {%- for p in site.data.photos %}
+    {%- assign w = site.data.works | where: "key", p.work | first %}
+    {%- capture page_url %}/archive/{{ w.zpp }}/{% endcapture %}
+    {%- capture fig_url %}{{ page_url }}fig-{{ p.fig }}.jpg{% endcapture %}
+    {%- comment %} Англійський підпис — у полі en запису; чого там немає, показуємо українською. {% endcomment %}
+    {%- if lang == 'en' and p.en %}{% assign e = p.en %}{% else %}{% assign e = p %}{% endif %}
+    {%- assign image = p.image | default: fig_url %}
+        <li>
+            <figure>
+                <a class="photo" href="{{ image }}"{% if p.bw %} data-bw="{{ p.bw }}"{% endif %}>
+                    <img src="{{ image }}" alt="{{ e.caption | default: p.caption | strip_html | escape }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy"{% if p.position %} style="object-position: {{ p.position }}"{% endif %}>
+                </a>
+                <figcaption><strong>{{ e.date | default: p.date }}.</strong> {{ e.caption | default: p.caption }}{% if p.note %} {{ e.note | default: p.note }}{% endif %}
+                    <span class="src">{{ t.photo_source }}: {% if p.source_url %}<a href="{{ p.source_url }}" target="_blank" rel="noopener">{{ e.source | default: p.source }}</a>{% if p.group_url %}, {{ t.photo_group }} <a href="{{ p.group_url }}" target="_blank" rel="noopener">{{ t.photo_group_open }}{{ p.group }}{{ t.photo_group_close }}</a> {{ t.photo_on_facebook }}{% endif %}{% else %}<a href="{{ page_url }}#fig-{{ p.fig }}">{{ e.source | default: p.source }}, {{ e.locator | default: p.locator }}</a> ({{ w.zpp }}){% endif %}{% if p.source_more %}. {{ e.source_more | default: p.source_more }}{% endif %}</span>
+                </figcaption>
+            </figure>
+        </li>
+    {%- endfor %}
+    </ul>

@@ -4,6 +4,7 @@
 # Фото не з архіву: замість work, fig і locator — image, source_url і source; group_url і group — спільнота, де його опубліковано;
 # source_more — друге джерело (HTML).
 # locator — де фото в друкованому джерелі; note — додаткова примітка; position — який край не обрізати в сітці.
+# en — підписи для /en/photos/ (ті самі поля англійською); нове фото додаємо одразу з ними.
 - work: chkhaidze-gvasalia-1951
   fig: 1
   date: "Опубліковано 1951"
@@ -12,6 +13,11 @@
   locator: "фото 1"
   width: 856
   height: 545
+  en:
+    date: "Published 1951"
+    caption: "A young tea plantation of the Kuibyshev collective farm, Mukachevo district. The farm’s chairman, F. V. Simochko, and the agronomist S. F. Lykho[?]va count and measure tea seedlings."
+    source: "Chkhaidze &amp; Gvasalia, 1951"
+    locator: "photo 1"
 - work: chkhaidze-gvasalia-1951
   fig: 2
   date: "Опубліковано 1951"
@@ -20,6 +26,11 @@
   locator: "фото 2"
   width: 850
   height: 560
+  en:
+    date: "Published 1951"
+    caption: "A one-year-old tea plantation on the geographical trial plot of the field station of the All-Union Research Institute of Tea and Subtropical Crops. Chapaev collective farm, Irshava district."
+    source: "Chkhaidze &amp; Gvasalia, 1951"
+    locator: "photo 2"
 - work: gvasalia-1951
   fig: 1
   date: "Опубліковано 1951"
@@ -28,6 +39,11 @@
   locator: "фото 1"
   width: 391
   height: 574
+  en:
+    date: "Published 1951"
+    caption: "One-year-old tea seedlings shaded with branches."
+    source: "Gvasalia, 1951"
+    locator: "photo 1"
 - work: gvasalia-1951
   fig: 2
   date: "Опубліковано 1951"
@@ -36,6 +52,11 @@
   locator: "фото 2"
   width: 436
   height: 384
+  en:
+    date: "Published 1951"
+    caption: "Tea seedlings: unshaded (left), shaded with bush beans (centre) and shaded with green branches (right)."
+    source: "Gvasalia, 1951"
+    locator: "photo 2"
 - work: gvasalia-1951
   fig: 3
   date: "Опубліковано 1951"
@@ -44,6 +65,11 @@
   locator: "фото 3"
   width: 447
   height: 362
+  en:
+    date: "Published 1951"
+    caption: "Unshaded tea seedlings scorched by the sun."
+    source: "Gvasalia, 1951"
+    locator: "photo 3"
 - work: gvasalia-1951
   fig: 4
   date: "Опубліковано 1951"
@@ -52,6 +78,11 @@
   locator: "фото 4"
   width: 452
   height: 640
+  en:
+    date: "Published 1951"
+    caption: "Two-year-old tea bushes: single-row sowing (left) and cluster sowing (right)."
+    source: "Gvasalia, 1951"
+    locator: "photo 4"
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 1
   date: "1953"
@@ -64,6 +95,13 @@
   source_more: "Також: РГАКФД, за публікацією <a href='https://was.media/ru/microformats/chaj-v-ukraine/' target='_blank' rel='noopener'>WAS</a>"
   width: 1600
   height: 1066
+  en:
+    date: "1953"
+    caption: "Tea plantation in Transcarpathia, Mukachevo."
+    note: "Colourised by <a href='https://www.facebook.com/arkadiy.shynshynov' target='_blank' rel='noopener'>Arkadii Shynshynov</a>."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 1"
+    source_more: "Also: Russian State Documentary Film and Photo Archive (RGAKFD), as published by <a href='https://was.media/ru/microformats/chaj-v-ukraine/' target='_blank' rel='noopener'>WAS</a>"
 - image: /photos/lavchany-kopaiut.jpg
   date: "Рік невідомий"
   caption: "Місцеві жителі с. Лавки працюють на «Чайові»."
@@ -74,6 +112,11 @@
   source_more: "Автор допису: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Руслан Росул</a>"
   width: 1600
   height: 1211
+  en:
+    date: "Year unknown"
+    caption: "Residents of the village of Lavky working at “Chaiova”, the local name for the tea plantation."
+    source: "post by Ruslan Rosul, 24 November 2026"
+    source_more: "Post author: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Ruslan Rosul</a>"
 - image: /photos/kutskir-zaitsev.jpg
   date: "Рік невідомий"
   caption: "Марія Василівна Куцкірь, робітниця чайної плантації з с. Лавки, і С. І. Зайцев, директор ботанічного саду Ужгородського університету."
@@ -84,6 +127,11 @@
   source_more: "Автор допису: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Руслан Росул</a>. Також: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>допис у групі «Жорнина»</a>"
   width: 1242
   height: 854
+  en:
+    date: "Year unknown"
+    caption: "Mariia Vasylivna Kutskir, a tea plantation worker from the village of Lavky, and S. I. Zaitsev, director of the Botanical Garden of Uzhhorod University."
+    source: "post by Ruslan Rosul, 3 November 2025"
+    source_more: "Post author: <a href='https://www.facebook.com/profile.php?id=61576717276724' target='_blank' rel='noopener'>Ruslan Rosul</a>. Also: <a href='https://www.facebook.com/groups/zhornyna.tea.plantation/posts/3688745097926601/' target='_blank' rel='noopener'>post in the Zhornyna group</a>"
 - work: chkhaidze-1959
   fig: 1
   date: "Опубліковано 1959"
@@ -92,6 +140,11 @@
   locator: "фото 1"
   width: 416
   height: 289
+  en:
+    date: "Published 1959"
+    caption: "Mulching between the rows of a tea plantation. Mukachevo."
+    source: "Chkhaidze, Kovalenko &amp; Gvasalia, 1959"
+    locator: "photo 1"
 - work: chkhaidze-1959
   fig: 2
   date: "Опубліковано 1959"
@@ -100,6 +153,11 @@
   locator: "фото 2"
   width: 423
   height: 288
+  en:
+    date: "Published 1959"
+    caption: "Tea plantation without mulching (control). Mukachevo."
+    source: "Chkhaidze, Kovalenko &amp; Gvasalia, 1959"
+    locator: "photo 2"
 - work: chkhaidze-1959
   fig: 3
   date: "Опубліковано 1959"
@@ -108,6 +166,11 @@
   locator: "фото 3"
   width: 417
   height: 242
+  en:
+    date: "Published 1959"
+    caption: "Tea plantation in Mukachevo at the field station of the All-Union Research Institute of Tea and Subtropical Crops. Four-row sowing, low-crown cultivation."
+    source: "Chkhaidze, Kovalenko &amp; Gvasalia, 1959"
+    locator: "photo 3"
 - work: bubriak-zaitsev-1979
   fig: 1
   date: "Опубліковано 1979"
@@ -116,6 +179,11 @@
   locator: "с. 18"
   width: 1036
   height: 818
+  en:
+    date: "Published 1979"
+    caption: "Tea in bloom."
+    source: "Bubriak &amp; Zaitsev, 1979"
+    locator: "p. 18"
 - work: bubriak-zaitsev-1979
   fig: 2
   date: "Опубліковано 1979"
@@ -124,6 +192,11 @@
   locator: "с. 18"
   width: 1434
   height: 825
+  en:
+    date: "Published 1979"
+    caption: "Tea in a forest clearing."
+    source: "Bubriak &amp; Zaitsev, 1979"
+    locator: "p. 18"
 - work: bubriak-zaitsev-1979
   fig: 3
   date: "Опубліковано 1979"
@@ -132,6 +205,11 @@
   locator: "с. 18"
   width: 1424
   height: 725
+  en:
+    date: "Published 1979"
+    caption: "General view of the surviving tea plantations at the former field station of the All-Union Research Institute of Tea and Subtropical Crops."
+    source: "Bubriak &amp; Zaitsev, 1979"
+    locator: "p. 18"
 - image: /photos/komendar-petrus-1987.jpg
   date: "1987"
   caption: "Професор В. І. Комендар (ліворуч) і к. б. н. Ю. Ю. Петрус на чайній плантації в околиці м. Мукачева."
@@ -140,6 +218,11 @@
   source_more: "Там світлину взято з книги В. Г. Рошка «Історія біологічного факультету Ужгородського національного університету», 2004. Також: <a href='https://www.facebook.com/permalink.php?story_fbid=pfbid0WqtcpDpLJGJxHNqwZRcKGpYX7KbJoTUGmaZS4zRAzL3R6ouqHRdaExKwCHsHxtfxl&amp;id=100064861563463' target='_blank' rel='noopener'>допис про книгу</a>"
   width: 748
   height: 666
+  en:
+    date: "1987"
+    caption: "Professor V. I. Komendar (left) and Yu. Yu. Petrus, Candidate of Biological Sciences, at the tea plantation near Mukachevo."
+    source: "“Vasyl Ivanovych Komendar… Memoirs for the centenary of his birth” (in Ukrainian), Rakhiv, 2026, p. 140, photo 32"
+    source_more: "The photo was taken there from V. H. Roshko’s book “History of the Faculty of Biology of Uzhhorod National University” (in Ukrainian), 2004. Also: <a href='https://www.facebook.com/permalink.php?story_fbid=pfbid0WqtcpDpLJGJxHNqwZRcKGpYX7KbJoTUGmaZS4zRAzL3R6ouqHRdaExKwCHsHxtfxl&amp;id=100064861563463' target='_blank' rel='noopener'>post about the book</a>"
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 2
   date: "2016"
@@ -149,6 +232,11 @@
   width: 390
   height: 384
   position: top
+  en:
+    date: "2016"
+    caption: "Rows of <i>C. sinensis</i> before restoration work began. Mukachevo, “Shyrokyi” tract."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 2"
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 3
   date: "2023"
@@ -158,6 +246,11 @@
   width: 637
   height: 387
   position: left
+  en:
+    date: "2023"
+    caption: "General view of the restored section with <i>C. sinensis</i> plants. Mukachevo, “Shyrokyi” tract."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 3"
 - work: krasovskyi-et-al-2026-mukachevo
   fig: 4
   date: "2024"
@@ -166,6 +259,11 @@
   locator: "рис. 4"
   width: 800
   height: 521
+  en:
+    date: "2024"
+    caption: "<i>C. sinensis</i> in flower. Mukachevo, “Shyrokyi” tract."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 4"
 - work: krasovskyi-et-al-2026-locations
   fig: 1
   date: "14.04.2026"
@@ -174,6 +272,11 @@
   locator: "рис. 1"
   width: 519
   height: 616
+  en:
+    date: "14 April 2026"
+    caption: "General view of the tea plantation near Mukachevo."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 1"
 - work: krasovskyi-et-al-2026-locations
   fig: 2
   date: "14.04.2026"
@@ -183,3 +286,8 @@
   width: 708
   height: 437
   position: left
+  en:
+    date: "14 April 2026"
+    caption: "Seeds of <i>C. sinensis</i>. Khorol Botanical Garden."
+    source: "Krasovskyi, Malyhin et al., 2026"
+    locator: "fig. 2"

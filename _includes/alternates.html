@@ -1,0 +1,6 @@
+{%- comment -%} Переклад сторінки для пошуковиків: поле translation у заголовку — адреса тієї самої сторінки іншою мовою. {%- endcomment -%}
+{%- if page.translation %}
+{%- if page.lang == 'en' %}{% assign other = 'uk' %}{% else %}{% assign other = 'en' %}{% endif %}
+    <link rel="alternate" hreflang="{{ page.lang | default: 'uk' }}" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="{{ other }}" href="{{ page.translation | absolute_url }}">
+{%- endif %}

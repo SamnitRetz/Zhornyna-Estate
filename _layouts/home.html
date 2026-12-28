@@ -1,0 +1,215 @@
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- include alternates.html %}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zhornyna Estate">
+    <meta property="og:locale" content="{% if lang == 'en' %}en_GB{% else %}uk_UA{% endif %}">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ page.description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="https://zhornyna.estate/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body, html {
+            height: 100%;
+            font-family: 'Montserrat', sans-serif;
+            background-color: transparent;
+            overflow-y: auto; 
+        }
+
+        .bg-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.85)), url('/bg.jpg?v=1000');
+            background-size: cover;
+            background-position: bottom center;
+            background-repeat: no-repeat;
+            z-index: -1;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 48px 20px;
+        }
+
+        .logo-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+            max-width: 320px;
+            width: 85%;
+        }
+
+        .logo-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            pointer-events: none;
+            -webkit-user-drag: none;
+        }
+
+        .shield {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 10;
+            background: transparent;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            color: #2d5a27;
+            margin-bottom: 40px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 30px;
+            z-index: 20;
+        }
+
+        .social-links a {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            opacity: 0.9;
+            display: inline-block;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-5px);
+            opacity: 1;
+        }
+
+        .social-links svg {
+            width: 32px;
+            height: 32px;
+            fill: #2d5a27;
+        }.top-nav {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+            z-index: 20;
+        }
+
+        .top-nav a {
+            text-decoration: none;
+            color: #2d5a27;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease, transform 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .top-nav a:hover {
+            color: #1a3616;
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 480px) {
+            .top-nav { gap: 15px; margin-bottom: 30px; font-size: 0.95rem; }
+            h1 { margin-bottom: 30px; }
+            .social-links { gap: 20px; }
+            .logo-wrapper { max-width: 250px; }
+            .top-nav { gap: 15px; margin-bottom: 30px; font-size: 0.95rem; }
+        }
+
+        /* Перемикач мов: те саме, що в assets/site.css */
+        .lang-switch { position: absolute; top: 8px; right: 16px; display: flex; gap: 2px; font-size: 0.85rem; font-weight: 600; z-index: 20; }
+        .lang-switch > * { min-width: 40px; padding: 6px 8px; border-radius: 6px; text-align: center; color: #2d5a27; }
+        .lang-switch a { text-decoration: none; }
+        .lang-switch a:hover, .lang-switch a:focus-visible { background: rgba(45, 90, 39, 0.12); }
+        .lang-switch [aria-current] { background: #2d5a27; color: #fff; }
+
+        .site-footer { margin-top: 36px; z-index: 20; }
+        .site-footer a { color: #2d5a27; font-size: 0.85rem; text-decoration: none; border-bottom: 1px solid rgba(45, 90, 39, 0.4); }
+        .site-footer a:hover { color: #1a3616; }
+
+        /* Окремий легший фон для телефонів (вертикальна орієнтація) */
+        @media (orientation: portrait) {
+            .bg-overlay {
+                background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.85)), url('/bg-mobile.jpg?v=1');
+            }
+        }
+    </style>
+{%- include analytics.html %}
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <main class="container">
+        {% include lang-switch.html %}
+        <nav class="top-nav">
+            {%- if t.bibliography %}
+            <a href="/bibliography/">{{ t.bibliography }}</a>
+            {%- endif %}
+            <a href="{{ t.photos_url }}">{{ t.photos }}</a>
+            {%- if t.standards %}
+            <a href="/standards.html">{{ t.standards }}</a>
+            {%- endif %}
+            <a href="https://www.adamenko-tours.com/activity/chajna-plantacziya/" target="_blank">Adamenko Tours</a>
+            <a href="https://hktea.studio/" target="_blank">HK TEA studio</a>
+        </nav>
+        <div class="logo-wrapper" oncontextmenu="return false;">
+            <img src="/logo.png" alt="Zhornyna Tea Plantation Logo">
+            <div class="shield"></div>
+        </div>
+
+        <h1>{{ t.plantation }}</h1>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/groups/zhornyna.tea.plantation" target="_blank" aria-label="Facebook">
+                <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            
+            <a href="https://tea-across-the-world.blogspot.com/" target="_blank" aria-label="Blog">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            </a>
+
+            <a href="https://www.instagram.com/zhornyna.tea/" target="_blank" aria-label="Instagram">
+                <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204 0.013-3.583 0.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.209-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+
+            <a href="https://t.me/zhornyna" target="_blank" aria-label="Telegram">
+                <svg viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.891 8.146l-1.92 9.044c-.145.641-.519.799-1.059.497l-2.92-2.153-1.41 1.356c-.156.156-.285.285-.585.285l.209-2.977 5.418-4.895c.235-.209-.051-.326-.364-.118l-6.696 4.215-2.887-.902c-.628-.196-.64-.628.131-.929l11.279-4.347c.523-.196.981.118.804.85z"/></svg>
+            </a>
+        </div>
+        <footer class="site-footer"><a href="{{ t.copyright_url }}">{{ t.copyright }}</a></footer>
+    </main>
+
+</body>
+</html>
