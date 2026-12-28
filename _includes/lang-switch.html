@@ -1,0 +1,12 @@
+{%- comment -%} Перемикач UA / EN: лише на сторінках, що мають переклад (поле translation у заголовку). {%- endcomment -%}
+{%- if page.translation -%}
+<nav class="lang-switch" aria-label="Мова / Language">
+    {%- if page.lang == 'en' %}
+    <a href="{{ page.translation }}" lang="uk" hreflang="uk" title="Українською">UA</a>
+    <span aria-current="true">EN</span>
+    {%- else %}
+    <span aria-current="true">UA</span>
+    <a href="{{ page.translation }}" lang="en" hreflang="en" title="In English">EN</a>
+    {%- endif %}
+</nav>
+{%- endif -%}

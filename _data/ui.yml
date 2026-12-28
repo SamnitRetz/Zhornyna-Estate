@@ -1,0 +1,44 @@
+# Написи інтерфейсу двома мовами: меню, нижній рядок, головна, «Фото», кнопки.
+# Мову сторінки задає поле lang у її заголовку (без нього — uk); тексти самих сторінок — у їхніх файлах.
+uk:
+  home_url: /
+  home: "Головна"
+  bibliography: "Бібліографія"
+  photos_url: /photos/
+  photos: "Фото"
+  standards: "Нормування у чаї та тізанах"
+  copyright_url: /copyright/
+  copyright: "Авторські права"
+  to_top: "На початок сторінки"
+  plantation: "Чайна плантація Жорнина®"
+  photo_source: "Джерело"
+  photo_group: "група"
+  photo_group_open: "«"
+  photo_group_close: "»"
+  photo_on_facebook: "у Facebook"
+  viewer: "Перегляд фото"
+  viewer_prev: "Попереднє фото"
+  viewer_next: "Наступне фото"
+  viewer_bw: "Чорно-біла"
+  viewer_color: "Кольорова"
+  viewer_close: "Закрити"
+en:
+  home_url: /en/
+  home: "Home"
+  photos_url: /en/photos/
+  photos: "Photos"
+  copyright_url: /en/copyright/
+  copyright: "Copyright"
+  to_top: "Back to top"
+  plantation: "Zhornyna Tea Plantation®"
+  photo_source: "Source"
+  photo_group: "group"
+  photo_group_open: "“"
+  photo_group_close: "”"
+  photo_on_facebook: "on Facebook"
+  viewer: "Photo viewer"
+  viewer_prev: "Previous photo"
+  viewer_next: "Next photo"
+  viewer_bw: "Black and white"
+  viewer_color: "Colour"
+  viewer_close: "Close"

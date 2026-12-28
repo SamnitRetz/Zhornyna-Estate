@@ -1,0 +1,49 @@
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
+<dialog class="viewer" id="viewer" aria-label="{{ t.viewer }}">
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="viewer-bar">
+        <button type="button" data-step="-1" aria-label="{{ t.viewer_prev }}">←</button>
+        <button type="button" data-bw-toggle hidden>{{ t.viewer_bw }}</button>
+        <button type="button" data-close>{{ t.viewer_close }}</button>
+        <button type="button" data-step="1" aria-label="{{ t.viewer_next }}">→</button>
+    </div>
+</dialog>
+<script>
+// Перегляд фото повністю. Без JavaScript посилання просто відкриває файл.
+(function () {
+  var dialog = document.getElementById('viewer');
+  var links = Array.prototype.slice.call(document.querySelectorAll('#photos .photo'));
+  if (!dialog.showModal) return;
+  var img = dialog.querySelector('img'), caption = dialog.querySelector('figcaption'), current = 0;
+  var BW = {{ t.viewer_bw | jsonify }}, COLOR = {{ t.viewer_color | jsonify }};
+  var toggle = dialog.querySelector('[data-bw-toggle]');
+  function show(i) {
+    current = (i + links.length) % links.length;
+    var link = links[current];
+    img.src = link.href;
+    toggle.hidden = !link.dataset.bw;
+    toggle.textContent = BW;
+    img.alt = link.querySelector('img').alt;
+    caption.innerHTML = link.parentNode.querySelector('figcaption').innerHTML;
+  }
+  links.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); show(i); dialog.showModal();
+    });
+  });
+  dialog.addEventListener('click', function (e) {
+    var button = e.target.closest('button');
+    if (button === toggle) {
+      var toBw = toggle.textContent === BW;
+      img.src = toBw ? links[current].dataset.bw : links[current].href;
+      toggle.textContent = toBw ? COLOR : BW;
+    } else if (button && button.dataset.step) show(current + Number(button.dataset.step));
+    else if (button || e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+})();
+</script>

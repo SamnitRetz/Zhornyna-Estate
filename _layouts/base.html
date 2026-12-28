@@ -1,5 +1,6 @@
+{%- assign lang = page.lang | default: 'uk' %}{% assign t = site.data.ui[lang] -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'uk' }}">
+<html lang="{{ lang }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <title>{{ page.title }} | Zhornyna Estate</title>
     <meta name="description" content="{{ desc | escape }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- include alternates.html %}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
@@ -30,11 +32,12 @@
 <body>
     <div class="bg-overlay"></div>
     <main class="container">
+        {% include lang-switch.html %}
         {% include nav.html %}
         {{ content }}
         {% include footer.html %}
     </main>
-    <a href="#" class="to-top" id="to-top" aria-label="На початок сторінки" title="На початок сторінки">↑</a>
+    <a href="#" class="to-top" id="to-top" aria-label="{{ t.to_top }}" title="{{ t.to_top }}">↑</a>
     <script>
     (function () {
       var b = document.getElementById('to-top');
